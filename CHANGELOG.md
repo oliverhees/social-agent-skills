@@ -6,4 +6,4 @@
 - New `fit.py` platform checker driven by `platform.json` per channel (length, truncation edge, hashtags, links, platform traps; X-weighted character count).
 - Algorithm 2026 teaser per channel (full playbooks in Pro).
 - Hook/formula banks: 20-22 per channel with German examples.
-- `install.sh`, `tests/smoke.sh`, CI on Python 3.9/3.12, EN/DE README with release posters, START-HERE guides, install prompt.
+- `install.sh`, `tests/smoke.sh`, CI on Python 3.10/3.13, EN/DE README with release posters, START-HERE guides, install prompt.

@@ -187,7 +187,7 @@ next step) and waits for your yes.
 `bash tests/smoke.sh` validates every skill's frontmatter and data files, runs all three
 humanizer scripts in every pack on a synthetic AI-slop text (must be FLAGGED) and a
 human text (must PASS), exercises `fit.py` on every field, and installs into a temp
-folder. No network, no keys. CI runs it on Python 3.9 and 3.12.
+folder. No network, no keys. CI runs it on Python 3.10 and 3.13.
 
 ## 🔧 Status
 

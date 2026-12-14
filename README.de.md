@@ -183,7 +183,7 @@ Plattform-Check, nächster Schritt) und wartet auf dein Ja.
 `bash tests/smoke.sh` prüft Frontmatter und Datendateien jedes Skills, lässt alle drei
 Humanizer-Skripte in jedem Paket auf einen synthetischen KI-Slop-Text (muss FLAGGED sein)
 und einen menschlichen Text (muss PASS sein) laufen, testet `fit.py` auf jedem Feld und
-installiert in einen Temp-Ordner. Kein Netz, keine Keys. CI läuft auf Python 3.9 und 3.12.
+installiert in einen Temp-Ordner. Kein Netz, keine Keys. CI läuft auf Python 3.10 und 3.13.
 
 ## 🔧 Status
 
