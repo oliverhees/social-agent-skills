@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "social-agent-skills",
-  "description": "Seven social media specialist skill packs for Claude",
+  "description": "Seven social media specialist skill packs for AI agents (Claude Code, Codex, Gemini CLI, Copilot, Cursor)",
   "owner": {
     "name": "Oliver Hees aka Aiianer",
     "url": "https://aiianer.de"

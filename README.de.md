@@ -2,15 +2,15 @@
 
 **✨ STATUS: v1.0 · STAND: DEZEMBER 2026**
 
-![Social Agent Skills — sieben Social-Media-Spezialisten für Claude](docs/assets/social-agent-skills-release.de.png)
+![Social Agent Skills — sieben Social-Media-Spezialisten für deinen KI-Agenten](docs/assets/social-agent-skills-release.de.png)
 
 # 📣 Social Agent Skills
 
-**Sieben Kanal-Spezialisten für Claude. Eine Stimme. Null KI-Slop.**
+**Sieben Kanal-Spezialisten für deinen KI-Agenten. Eine Stimme. Null KI-Slop.**
 
 <p align="center">
   <a href="#-lizenz"><img src="https://img.shields.io/badge/License-MIT-8B5CF6" alt="License" /></a>
-  <img src="https://img.shields.io/badge/F%C3%BCr-Claude%20Code-8B5CF6" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Agent%20Skills-Claude%20Code%20%7C%20Codex%20%7C%20Gemini%20%7C%20Copilot-8B5CF6" alt="Agent Skills" />
   <img src="https://img.shields.io/badge/Skills-28-8B5CF6" alt="28 skills" />
   <img src="https://img.shields.io/badge/Kan%C3%A4le-7-22D3EE" alt="7 channels" />
   <img src="https://img.shields.io/badge/Humanizer-DE%20%2B%20EN-22D3EE" alt="Humanizer DE+EN" />
@@ -30,7 +30,7 @@
 
 ## Was ist das?
 
-Social Agent Skills sind **28 Claude-Skills in 7 Paketen** — ein
+Social Agent Skills sind **28 Agent-Skills in 7 Paketen** — ein
 Spezialist pro Kanal: **LinkedIn, Instagram, TikTok, YouTube Shorts, Facebook, Pinterest
 und X**. Jedes Paket kennt die Ranking-Signale, Formate, Limits und Fallen seiner
 Plattform (Stand 2026), schreibt in **deiner** Stimme und schickt jeden Entwurf durch

@@ -2,15 +2,15 @@
 
 **✨ STATUS: v1.0 · AS OF DECEMBER 2026**
 
-![Social Agent Skills — seven social media specialists for Claude](docs/assets/social-agent-skills-release.en.png)
+![Social Agent Skills — seven social media specialists for your AI agent](docs/assets/social-agent-skills-release.en.png)
 
 # 📣 Social Agent Skills
 
-**Seven channel specialists for Claude. One voice. Zero AI slop.**
+**Seven channel specialists for your AI agent. One voice. Zero AI slop.**
 
 <p align="center">
   <a href="#-license"><img src="https://img.shields.io/badge/License-MIT-8B5CF6" alt="License" /></a>
-  <img src="https://img.shields.io/badge/For-Claude%20Code-8B5CF6" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Agent%20Skills-Claude%20Code%20%7C%20Codex%20%7C%20Gemini%20%7C%20Copilot-8B5CF6" alt="Agent Skills" />
   <img src="https://img.shields.io/badge/Skills-28-8B5CF6" alt="28 skills" />
   <img src="https://img.shields.io/badge/Channels-7-22D3EE" alt="7 channels" />
   <img src="https://img.shields.io/badge/Humanizer-DE%20%2B%20EN-22D3EE" alt="Humanizer DE+EN" />
@@ -30,7 +30,7 @@
 
 ## What is this?
 
-Social Agent Skills is a set of **28 Claude skills in 7 packs** — one specialist
+Social Agent Skills is a set of **28 agent skills in 7 packs** — one specialist
 per channel: **LinkedIn, Instagram, TikTok, YouTube Shorts, Facebook, Pinterest and X**.
 Each pack knows its platform's 2026 ranking signals, formats, limits and traps, writes
 in **your** voice, and runs every draft through a humanizer that actually executes code
