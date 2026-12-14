@@ -17,7 +17,7 @@ CONFIG = {
     "free_repo": "https://github.com/oliverhees/social-agent-skills",
     "community": "https://aiianer.de",
     "contact_mail": "hi@aiianer.de",
-    "site_url": "https://oliverhees.github.io/social-agent-skills/",  # für Open-Graph; nach eigener Domain ändern
+    "site_url": "https://social-agent-skills.com/",
 }
 
 CHANNELS = [  # key, name, skills pro, free writer, pro highlight DE, pro highlight EN
@@ -34,7 +34,7 @@ T = {
  "de": dict(
   lang="de", other="en", other_label="EN", home="", course_dir="kurs", imprint_dir="impressum", privacy_dir="datenschutz", thanks_dir="danke",
   nav_channels="Kanäle", nav_course="Gratis-Kurs", nav_faq="FAQ", buy="Pro holen", buy_full="Pro holen",
-  reassure="Einmal zahlen · kein Abo · Zugang zum privaten GitHub-Repo",
+  reassure="Einmal zahlen · kein Abo · Installation per Einmal-Prompt",
   ticker="Launch-Preis {lp} € statt {p} € ★ endet in <b data-cd>7 Tagen</b>",
   title="Social Agent Skills · 7 Social-Media-Spezialisten für Claude",
   desc="90 Claude-Skills für LinkedIn, Instagram, TikTok, YouTube Shorts, Facebook, Pinterest und X. Mit deutschem Humanizer, Algorithmus-Playbooks 2026 und Gratis-Kurs.",
@@ -81,7 +81,7 @@ T = {
          ("Audits","Deine echten Zahlen: Saves, Sends, Antworten, Wiedergabezeit statt Likes."),
          ("Publish nach Ja","Copy-Block oder Einplanen über Zernio. Nie ohne dein ausdrückliches Ja.")],
   price_label="Der Preis", price_h="Einmal zahlen. Behalten.",
-  receipt=[("90 Skills für 7 Kanäle",""),("Humanizer Deutsch + Englisch",""),("Algorithmus-Playbooks 2026 mit Quellen",""),("Hook-Banken, Profil-Scores, Pläne, Audits",""),("Playbook-Updates alle 90 Tage",""),("Privates GitHub-Repo, Install in 5 Minuten","")],
+  receipt=[("90 Skills für 7 Kanäle",""),("Humanizer Deutsch + Englisch",""),("Algorithmus-Playbooks 2026 mit Quellen",""),("Hook-Banken, Profil-Scores, Pläne, Audits",""),("Playbook-Updates alle 90 Tage",""),("Installation per Einmal-Prompt, kein GitHub nötig","")],
   receipt_total="Heute", receipt_once="einmalig · kein Abo", receipt_thanks="danke · jetzt geh posten",
   vs_free="Lieber erst testen? Die Gratis-Version mit 28 Skills liegt offen auf GitHub.",
   rest_label="Laufen lassen", rest_h="Du sagst nur noch Ja.",
@@ -97,8 +97,9 @@ T = {
        ("Klingt das dann nicht trotzdem nach KI?","Der Humanizer entfernt die typischen Spuren und misst fünf Signale. Die letzten Prozent kommen aus deiner voice.md und deinen echten Zahlen. Die Skills erfinden nie Zahlen oder Kunden."),
        ("Sind die Skills auf Deutsch?","Ja, geschrieben für den deutschsprachigen Raum. Der Humanizer kann Deutsch und Englisch. Auf Wunsch antworten die Skills auf Englisch."),
        ("Was ist der Unterschied zur Gratis-Version?","Gratis: 28 Skills (Schreiber, Kommentare, Humanizer, Algorithmus-Teaser pro Kanal). Pro: 90 Skills mit Plänen, Audits, Profil-Scores, DMs, Repurposing, allen Formaten, vollen Playbooks und Publish."),
-       ("Wie bekomme ich Zugang?","Nach dem Kauf über Digistore24 bekommst du eine Mail mit den nächsten Schritten. Du nennst deinen GitHub-Namen und erhältst eine Einladung ins private Repo."),
-       ("Was heißt „Updates alle 90 Tage“?","Algorithmen ändern sich. Die Playbooks werden regelmäßig mit Quellen aktualisiert. Du holst Updates mit git pull."),
+       ("Wie bekomme ich Zugang?","Direkt nach dem Kauf landest du in deinem Mitgliederbereich und bekommst eine Mail mit Login-Link. Dort erzeugst du deinen persönlichen Install-Prompt, fügst ihn in Claude Code ein, und Claude installiert alles. Kein GitHub-Konto nötig."),
+       ("Warum funktioniert der Install-Link nur einmal?","Damit dein Zugang deiner bleibt. Jeder Prompt enthält einen Download-Link, der nach einem Aufruf erlischt. Für einen zweiten Rechner oder eine Neuinstallation erzeugst du im Mitgliederbereich einfach einen neuen Prompt (bis zu 5)."),
+       ("Was heißt „Updates alle 90 Tage“?","Algorithmen ändern sich. Die Playbooks werden regelmäßig mit Quellen aktualisiert. Im Mitgliederbereich holst du dir dafür einen Update-Prompt; deine voice.md bleibt unberührt."),
        ("Ist das ein Abo?","Nein. Einmal zahlen, behalten."),
        ("Garantiert mir das Reichweite?","Nein. Niemand kann dir Reichweite verkaufen. Die Skills bringen das Wissen und die Struktur. Ergebnisse hängen von deinem Thema, deinen Inhalten und deiner Konstanz ab.")],
   final_h="Launch-Preis noch", final_after="Danach {p} €.", final_over="Jetzt {p} € einmalig.",
@@ -112,7 +113,7 @@ T = {
  "en": dict(
   lang="en", other="de", other_label="DE", home="en/", course_dir="en/course", imprint_dir="en/imprint", privacy_dir="en/privacy", thanks_dir="en/thanks",
   nav_channels="Channels", nav_course="Free course", nav_faq="FAQ", buy="Get Pro", buy_full="Get Pro",
-  reassure="Pay once · no subscription · access to the private GitHub repo",
+  reassure="Pay once · no subscription · install with a one-time prompt",
   ticker="Launch price €{lp} instead of €{p} ★ ends in <b data-cd>7 days</b>",
   title="Social Agent Skills · 7 social media specialists for Claude",
   desc="90 Claude skills for LinkedIn, Instagram, TikTok, YouTube Shorts, Facebook, Pinterest and X. German + English humanizer, 2026 algorithm playbooks and a free course.",
@@ -159,7 +160,7 @@ T = {
          ("Audits","Your real numbers: saves, sends, replies, watch time instead of likes."),
          ("Publish after yes","Copy block or scheduling via Zernio. Never without your explicit yes.")],
   price_label="The price", price_h="Pay once. Keep it.",
-  receipt=[("90 skills for 7 channels",""),("Humanizer German + English",""),("2026 algorithm playbooks with sources",""),("Hook banks, profile scores, plans, audits",""),("Playbook updates every 90 days",""),("Private GitHub repo, install in 5 minutes","")],
+  receipt=[("90 skills for 7 channels",""),("Humanizer German + English",""),("2026 algorithm playbooks with sources",""),("Hook banks, profile scores, plans, audits",""),("Playbook updates every 90 days",""),("Install with a one-time prompt, no GitHub needed","")],
   receipt_total="Today", receipt_once="one-time · no subscription", receipt_thanks="thank you · now go post",
   vs_free="Want to try first? The free edition with 28 skills is open on GitHub.",
   rest_label="Set it going", rest_h="You just say yes.",
@@ -175,8 +176,9 @@ T = {
        ("Won't it still sound like AI?","The humanizer removes the typical tells and measures five signals. The last points come from your voice.md and your real numbers. The skills never invent numbers or clients."),
        ("Are the skills in English?","They're written for German-speaking creators and answer in German by default. Say \"answer in English\" and they will. The humanizer handles both languages."),
        ("What's the difference to the free edition?","Free: 28 skills (writer, comments, humanizer, algorithm teaser per channel). Pro: 90 skills with plans, audits, profile scores, DMs, repurposing, all formats, full playbooks and publishing."),
-       ("How do I get access?","After buying via Digistore24 you get an email with the next steps. You send your GitHub username and receive an invite to the private repo."),
-       ("What does \"updates every 90 days\" mean?","Algorithms change. The playbooks are refreshed regularly with sources. You pull updates with git pull."),
+       ("How do I get access?","Right after buying you land in your member area and get an email with a login link. There you create your personal install prompt, paste it into Claude Code, and Claude installs everything. No GitHub account needed."),
+       ("Why does the install link only work once?","So your access stays yours. Each prompt contains a download link that expires after one use. For a second machine or a reinstall, just create a new prompt in the member area (up to 5)."),
+       ("What does \"updates every 90 days\" mean?","Algorithms change. The playbooks are refreshed regularly with sources. Grab an update prompt in the member area; your voice.md stays untouched."),
        ("Is it a subscription?","No. Pay once, keep it."),
        ("Does this guarantee reach?","No. Nobody can sell you reach. The skills bring the knowledge and the structure. Results depend on your topic, your content and your consistency.")],
   final_h="Launch price for", final_after="Then €{p}.", final_over="Now €{p}, one-time.",
@@ -230,13 +232,14 @@ def page(t, depth, path_here, path_other, title, desc, body, og_img="assets/img/
  <a class="l" href="{R(t['home'] or './')}#{'kanaele' if t['lang']=='de' else 'channels'}">{t['nav_channels']}</a>
  <a class="l" href="{R(t['course_dir'] + '/')}">{t['nav_course']}</a>
  <a class="l" href="{R(t['home'] or './')}#faq">{t['nav_faq']}</a>
+ <a class="l" href="/mitglieder/login?lang={t['lang']}">Login</a>
  <a class="lang" href="{R(path_other)}" hreflang="{t['other']}">{t['other_label']}</a>
  <a class="btn buy" href="{e(buy)}">{t['buy']} <span class="p"><span data-price>{price_str(t['lang'], lp)}</span></span></a>
 </div></nav>
 {body}
 <footer><div class="wrap">
  <div><a class="logo" href="{R(t['home'] or './')}"><i>7</i>social agent skills</a><p style="margin-top:14px;max-width:420px">{t['foot_about']}</p></div>
- <div><strong>{t['foot_links']}</strong><ul><li><a href="{CONFIG['free_repo']}">{t['gh_free']}</a></li><li><a href="{R(t['course_dir'] + '/')}">{t['nav_course']}</a></li><li><a href="{CONFIG['community']}">{t['community']}</a></li></ul></div>
+ <div><strong>{t['foot_links']}</strong><ul><li><a href="{CONFIG['free_repo']}">{t['gh_free']}</a></li><li><a href="{R(t['course_dir'] + '/')}">{t['nav_course']}</a></li><li><a href="{CONFIG['community']}">{t['community']}</a></li><li><a href="/mitglieder/login?lang={t['lang']}">{'Mitglieder-Login' if t['lang']=='de' else 'Member login'}</a></li></ul></div>
  <div><strong>{t['foot_legal']}</strong><ul><li><a href="{R(t['imprint_dir'] + '/')}">{t['imprint']}</a></li><li><a href="{R(t['privacy_dir'] + '/')}">{t['privacy']}</a></li><li>{CONFIG['contact_mail']}</li></ul></div>
  <p class="fine">© 2026 Oliver Hees aka Aiianer · {t['fine']}</p>
 </div></footer>
@@ -522,10 +525,11 @@ LEGAL = {
   "privacy": ("Datenschutz", """<h1>Datenschutzerklärung</h1>
 <p class="todo">Vorlage. Bitte vor Veröffentlichung rechtlich prüfen lassen und an Hosting und Zahlungsanbieter anpassen.</p>
 <h2>Verantwortlicher</h2><p>Oliver Hees, Kontakt: {mail}. Anschrift siehe <a href="../impressum/">Impressum</a>.</p>
-<h2>Keine Cookies, kein Tracking</h2><p>Diese Website setzt keine Cookies, nutzt keine Analyse-Tools und lädt keine Schriften oder Skripte von Drittanbietern. Alle Schriften werden von diesem Server ausgeliefert.</p>
-<h2>Hosting und Server-Logs</h2><p>Beim Aufruf verarbeitet der Hosting-Anbieter technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite, Browser) in Server-Logfiles, um die Seite auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO). <span class="todo">Hosting-Anbieter eintragen, z.B. GitHub Pages (GitHub Inc., USA) oder eigener Server.</span></p>
-<h2>Kauf über Digistore24</h2><p>Wenn du auf „Pro holen“ klickst, wirst du zu Digistore24 weitergeleitet. Dort gelten die Datenschutzbestimmungen der Digistore24 GmbH. Für die Freischaltung des privaten GitHub-Repos verarbeiten wir deinen Namen, deine E-Mail-Adresse und deinen GitHub-Benutzernamen (Art. 6 Abs. 1 lit. b DSGVO).</p>
-<h2>Links zu GitHub</h2><p>Links zu GitHub führen auf Seiten der GitHub Inc. Beim Klick gelten deren Datenschutzbestimmungen.</p>
+<h2>Keine Tracking-Cookies</h2><p>Die öffentliche Website setzt keine Cookies, nutzt keine Analyse-Tools und lädt keine Schriften oder Skripte von Drittanbietern. Alle Schriften werden von diesem Server ausgeliefert.</p>
+<h2>Hosting und Server-Logs</h2><p>Beim Aufruf verarbeitet der Hosting-Anbieter technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite, Browser) in Server-Logfiles, um die Seite auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO). <span class="todo">Hosting-Anbieter des eigenen Servers eintragen (z.B. Hetzner Online GmbH, Gunzenhausen).</span></p>
+<h2>Kauf über Digistore24</h2><p>Wenn du auf „Pro holen“ klickst, wirst du zu Digistore24 weitergeleitet. Dort gelten die Datenschutzbestimmungen der Digistore24 GmbH. Nach dem Kauf übermittelt Digistore24 uns Name, E-Mail-Adresse, Bestellnummer, Produkt und Sprache, damit wir deinen Zugang anlegen können (Art. 6 Abs. 1 lit. b DSGVO).</p>
+<h2>Mitgliederbereich</h2><p>Für den Mitgliederbereich speichern wir deine E-Mail-Adresse, deinen Namen, deine Bestellnummer, eine Lizenznummer sowie Zeitpunkte von Logins, erzeugten Install-Prompts und Downloads. Der Login erfolgt per Link an deine E-Mail-Adresse. Dafür setzen wir ein technisch notwendiges Sitzungs-Cookie (30 Tage). Die Daten speichern wir, solange dein Zugang besteht, und darüber hinaus nur, soweit gesetzliche Aufbewahrungspflichten das verlangen. Für den Mailversand nutzen wir <span class="todo">Mail-Dienst eintragen, z.B. Brevo</span>.</p>
+<h2>Links zu GitHub</h2><p>Links zur Gratis-Version führen auf Seiten der GitHub Inc. Beim Klick gelten deren Datenschutzbestimmungen.</p>
 <h2>Deine Rechte</h2><p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde.</p>"""),
   "thanks": ("Danke", """<h1>Danke! 🎉</h1>
 <p style="font-size:19px">Deine Bestellung ist angekommen. So bekommst du Zugang zum privaten Repo:</p>
@@ -534,7 +538,7 @@ LEGAL = {
  },
  "en": {
   "imprint": ("Imprint", """<h1>Imprint</h1><p>The legally binding imprint is available in German: <a href="../../impressum/">Impressum</a>.</p>"""),
-  "privacy": ("Privacy", """<h1>Privacy</h1><p>No cookies, no tracking, no third-party fonts or scripts. Purchases are handled by Digistore24 under its own privacy policy. The legally binding privacy policy is available in German: <a href="../../datenschutz/">Datenschutz</a>.</p>"""),
+  "privacy": ("Privacy", """<h1>Privacy</h1><p>No tracking, no third-party fonts or scripts. The member area uses one technically necessary session cookie. Purchases are handled by Digistore24 under its own privacy policy. The legally binding privacy policy is available in German: <a href="../../datenschutz/">Datenschutz</a>.</p>"""),
   "thanks": ("Thank you", """<h1>Thank you! 🎉</h1>
 <p style="font-size:19px">Your order is in. Here's how to get access to the private repo:</p>
 <ol style="font-size:18px"><li>Email <strong>{mail}</strong> with your order number and your <strong>GitHub username</strong>.</li><li>You'll get an invite to <code>github.com/oliverhees/social-agent-skills-pro</code>. Accept it.</li><li>Install as in lesson 2 of the free course, using the Pro repo.</li></ol>
@@ -547,7 +551,7 @@ def legal_pages(t):
     out = {}
     lang = t["lang"]
     other = T[t["other"]]
-    for key, dkey in (("imprint", "imprint_dir"), ("privacy", "privacy_dir"), ("thanks", "thanks_dir")):
+    for key, dkey in (("imprint", "imprint_dir"), ("privacy", "privacy_dir")):
         title, body = LEGAL[lang][key]
         path = t[dkey]
         depth = path.count("/") + 1

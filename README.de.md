@@ -22,7 +22,7 @@
 
 [Installation](#-installation) · [Benutzen](#-benutzen) · [Was drin ist](#-was-drin-ist) · [Humanizer](#-der-humanizer) · [Algorithmus 2026](#-algorithmus-2026-auf-einen-blick) · [Free vs Pro](#-free-vs-pro) · [Lizenz](#-lizenz)
 
-**🌐 [Website & Gratis-Kurs](https://oliverhees.github.io/social-agent-skills/)** · **🔒 [Pro holen](https://oliverhees.github.io/social-agent-skills/#preis)**
+**🌐 [Website & Gratis-Kurs](https://social-agent-skills.com/)** · **🔒 [Pro holen](https://social-agent-skills.com/#preis)**
 
 </div>
 
@@ -178,7 +178,7 @@ Plattform-Check, nächster Schritt) und wartet auf dein Ja.
 | Playbook-Updates alle 90 Tage | | ✅ |
 | Skills | **28** | **90** |
 
-**Pro:** einmalig kaufen → [oliverhees.github.io/social-agent-skills](https://oliverhees.github.io/social-agent-skills/#preis)
+**Pro:** einmalig kaufen → [social-agent-skills.com](https://social-agent-skills.com/#preis)
 
 ## 🧪 Tests
 
