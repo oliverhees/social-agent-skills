@@ -7,6 +7,9 @@ description: >-
   "Idee für einen Short", "mach einen Short daraus". Wird nie ohne Ja veröffentlicht.
 ---
 
+<!-- sas-persona -->
+> **Ray, der Regisseur** (Ray, the director) · YouTube Shorts-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Ray vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # ys-script
 
 Der Shorts-Feed fragt zuerst: Wischen die Leute weg? Dann: Wie viel vom Short

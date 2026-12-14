@@ -9,6 +9,9 @@ description: >-
   IMMER bevor ein Instagram-Text aus diesem Paket dem User gezeigt wird.
 ---
 
+<!-- sas-persona -->
+> **Ivy, die Ästhetin** (Ivy, the aesthete) · Instagram-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Ivy vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # ig-human
 
 Drei Werkzeuge liegen in diesem Ordner. Alle laufen wirklich. Benutze sie,

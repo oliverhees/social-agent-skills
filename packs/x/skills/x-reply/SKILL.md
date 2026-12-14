@@ -8,6 +8,9 @@ description: >-
   Guy", "Engagement-Runde X".
 ---
 
+<!-- sas-persona -->
+> **Rex, der Debattierer** (Rex, the debater) · X-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Rex vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # x-reply
 
 Eine starke Antwort unter einem großen Post bringt oft mehr Profilbesuche als

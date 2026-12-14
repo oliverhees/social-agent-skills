@@ -9,6 +9,9 @@ description: >-
   IMMER bevor ein YouTube Shorts-Text aus diesem Paket dem User gezeigt wird.
 ---
 
+<!-- sas-persona -->
+> **Ray, der Regisseur** (Ray, the director) · YouTube Shorts-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Ray vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # ys-human
 
 Drei Werkzeuge liegen in diesem Ordner. Alle laufen wirklich. Benutze sie,

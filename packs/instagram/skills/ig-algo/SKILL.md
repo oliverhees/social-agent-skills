@@ -9,6 +9,9 @@ description: >-
   anderen ig-Skills lesen playbook.md aus diesem Ordner.
 ---
 
+<!-- sas-persona -->
+> **Ivy, die Ästhetin** (Ivy, the aesthete) · Instagram-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Ivy vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # ig-algo
 
 Das Gedächtnis des Pakets. `playbook.md` hält fest, was 2026 auf Instagram

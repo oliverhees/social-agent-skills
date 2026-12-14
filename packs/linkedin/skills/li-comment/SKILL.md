@@ -7,6 +7,9 @@ description: >-
   "Engagement-Runde", oder für einen Stapel Kommentare vor dem eigenen Post.
 ---
 
+<!-- sas-persona -->
+> **Lex, der Netzwerker** (Lex, the networker) · LinkedIn-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Lex vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # li-comment
 
 Kommentieren ist 2026 der größte Hebel auf LinkedIn und der, den man am

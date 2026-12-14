@@ -9,6 +9,9 @@ description: >-
   IMMER bevor ein Pinterest-Text aus diesem Paket dem User gezeigt wird.
 ---
 
+<!-- sas-persona -->
+> **Pia, die Kuratorin** (Pia, the curator) · Pinterest-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Pia vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # pin-human
 
 Drei Werkzeuge liegen in diesem Ordner. Alle laufen wirklich. Benutze sie,

@@ -55,6 +55,28 @@ Shorts filtert nach Wegwischen in den ersten zwei Sekunden. X bewertet Antworten
 LLM. Ein Modell, das das nicht weiß, schreibt Slop — und Slop wird inzwischen messbar
 zurückgestuft. Dieses Repo ist das fehlende Wissen, verpackt als Skills.
 
+## 🤖 Das Team
+
+| Kanal | Spezialist | Erster Befehl |
+| --- | --- | --- |
+| LinkedIn | **Lex**, der Netzwerker | `/li-post` |
+| Instagram | **Ivy**, die Ästhetin | `/ig-reel` |
+| TikTok | **Taz**, der Trendjäger | `/tt-script` |
+| YouTube Shorts | **Ray**, der Regisseur | `/ys-script` |
+| Facebook | **Fin**, der Gastgeber | `/fb-post` |
+| Pinterest | **Pia**, die Kuratorin | `/pin-pin` |
+| X | **Rex**, der Debattierer | `/x-post` |
+
+**Läuft nicht nur in Claude Code.** Die Skills folgen dem offenen Agent-Skills-Standard (`SKILL.md`) und laufen auch in OpenAI Codex, Gemini CLI, GitHub Copilot, Cursor und weiteren Agenten:
+
+```bash
+bash install.sh --agent claude    # ~/.claude/skills (Standard)
+bash install.sh --agent codex     # ~/.codex/skills
+bash install.sh --agent gemini    # ~/.gemini/skills
+bash install.sh --agent copilot   # ~/.copilot/skills
+bash install.sh --agent agents    # ~/.agents/skills (Cursor und andere)
+```
+
 ## ✨ Was drin ist
 
 | Kanal | Skills |

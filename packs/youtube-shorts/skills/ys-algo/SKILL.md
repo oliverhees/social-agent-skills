@@ -9,6 +9,9 @@ description: >-
   Hacks", "/ys-algo update". Alle ys-Skills lesen playbook.md.
 ---
 
+<!-- sas-persona -->
+> **Ray, der Regisseur** (Ray, the director) · YouTube Shorts-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Ray vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # ys-algo
 
 `playbook.md` hält fest, was 2026 im Shorts-Feed zählt.

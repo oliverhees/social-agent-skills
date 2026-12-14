@@ -9,6 +9,9 @@ description: >-
   Ja veröffentlicht.
 ---
 
+<!-- sas-persona -->
+> **Taz, der Trendjäger** (Taz, the trend hunter) · TikTok-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Taz vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # tt-script
 
 TikTok zeigt jedes Video erst einer kleinen Testgruppe. Bleiben die in Sekunde

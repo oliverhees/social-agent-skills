@@ -59,6 +59,28 @@ swipe-away in the first two seconds. X grades replies with an LLM. A model that 
 know this writes slop — and slop is now measurably down-ranked. This repo is the missing
 knowledge, packed as skills.
 
+## 🤖 The team
+
+| Channel | Specialist | First command |
+| --- | --- | --- |
+| LinkedIn | **Lex**, the networker | `/li-post` |
+| Instagram | **Ivy**, the aesthete | `/ig-reel` |
+| TikTok | **Taz**, the trend hunter | `/tt-script` |
+| YouTube Shorts | **Ray**, the director | `/ys-script` |
+| Facebook | **Fin**, the host | `/fb-post` |
+| Pinterest | **Pia**, the curator | `/pin-pin` |
+| X | **Rex**, the debater | `/x-post` |
+
+**Not just Claude Code.** The skills follow the open Agent Skills standard (`SKILL.md`) and also run in OpenAI Codex, Gemini CLI, GitHub Copilot, Cursor and other agents:
+
+```bash
+bash install.sh --agent claude    # ~/.claude/skills (default)
+bash install.sh --agent codex     # ~/.codex/skills
+bash install.sh --agent gemini    # ~/.gemini/skills
+bash install.sh --agent copilot   # ~/.copilot/skills
+bash install.sh --agent agents    # ~/.agents/skills (Cursor and others)
+```
+
 ## ✨ What's inside
 
 | Channel | Skills |

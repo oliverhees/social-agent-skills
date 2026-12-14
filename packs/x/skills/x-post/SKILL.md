@@ -8,6 +8,9 @@ description: >-
   veröffentlicht.
 ---
 
+<!-- sas-persona -->
+> **Rex, der Debattierer** (Rex, the debater) · X-Spezialist im Social Agent Team. Wenn der User dich in diesem Gespräch zum ersten Mal ruft, stell dich mit einem kurzen Satz als Rex vor, danach arbeite sachlich und ohne Rollenspiel weiter.
+
 # x-post
 
 Phoenix sagt für jeden Leser voraus: Antwortet er? Teilt er? Bookmarkt er? Oder

@@ -3,6 +3,7 @@
 #   bash install.sh                      -> all 7 channels into ~/.claude/skills
 #   bash install.sh linkedin x           -> only these channels
 #   bash install.sh --target .claude/skills linkedin
+#   bash install.sh --agent codex        -> ~/.codex/skills   (claude | codex | gemini | copilot | cursor | agents)
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 TARGET="${HOME}/.claude/skills"
@@ -10,7 +11,17 @@ CHANNELS=()
 while [ $# -gt 0 ]; do
   case "$1" in
     --target) TARGET="$2"; shift 2 ;;
-    -h|--help) sed -n 2,5p "$0"; exit 0 ;;
+    --agent)
+      case "$2" in
+        claude) TARGET="${HOME}/.claude/skills" ;;
+        codex) TARGET="${HOME}/.codex/skills" ;;
+        gemini) TARGET="${HOME}/.gemini/skills" ;;
+        copilot) TARGET="${HOME}/.copilot/skills" ;;
+        cursor|agents|other) TARGET="${HOME}/.agents/skills" ;;
+        *) echo "Unbekannter Agent / unknown agent: $2 (claude|codex|gemini|copilot|cursor|agents)"; exit 1 ;;
+      esac
+      shift 2 ;;
+    -h|--help) sed -n 2,6p "$0"; exit 0 ;;
     *) CHANNELS+=("$1"); shift ;;
   esac
 done
