@@ -22,6 +22,8 @@
 
 [Install](#-install) · [Use](#-use) · [What's inside](#-whats-inside) · [Humanizer](#-the-humanizer) · [Algorithm 2026](#-algorithm-2026-in-one-screen) · [Free vs Pro](#-free-vs-pro) · [License](#-license)
 
+**🌐 [Website & free course](https://oliverhees.github.io/social-agent-skills/en/)** · **🔒 [Get Pro](https://oliverhees.github.io/social-agent-skills/en/#preis)**
+
 </div>
 
 ---
@@ -180,7 +182,7 @@ next step) and waits for your yes.
 | Playbook updates every 90 days | | ✅ |
 | Skills | **28** | **90** |
 
-**Pro** is available to members of the [AIIANER Community](https://aiianer.de).
+**Pro:** one-time purchase → [oliverhees.github.io/social-agent-skills](https://oliverhees.github.io/social-agent-skills/en/#preis)
 
 ## 🧪 Tests
 
