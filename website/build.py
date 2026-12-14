@@ -56,7 +56,7 @@ T = {
   obj=[("„KI-Texte klingen doch immer nach KI.“","Darum läuft jeder Entwurf durch den Humanizer: 223 Floskeln, unsichtbare Zeichen, Gedankenstriche raus, fünf Checks, Plattform-Regeln. Erst ab Mensch-Score 70 siehst du ihn.","#humanizer","So sieht der Check aus"),
        ("„Das ist bestimmt kompliziert.“","Ein Prompt in Claude Code, und Claude installiert alles selbst. Danach tippst du eine Zeile wie /li-post und eine Idee.","#so-gehts","So läuft es ab"),
        ("„Eine Plattform ist wie die andere.“","Eben nicht. LinkedIn bestraft, was Instagram belohnt. Darum gibt es sieben Spezialisten statt einem Prompt.","#kanaele","Die sieben Kanäle")],
-  term_label="Du tippst eine Zeile", term_h="Und der Spezialist arbeitet.",
+  term_label="Live-Ablauf", term_h="Und der Spezialist arbeitet.",
   term_cmd="/li-post Angebote von 5 Stunden auf 20 Minuten, mit einer Vorlage",
   term_steps=[("Stimme geladen","voice.md, 3 eigene Posts","0,4 s"),("Plattform-Regeln geladen","LinkedIn 2026, 21 Hook-Formeln","0,2 s"),("3 Hooks vorgeschlagen","#17 Zeitanker · #12 Vergleich · #3 Fehler","4 s"),("Entwurf geschrieben","1.240 Zeichen, Absätze 1–3 Zeilen","9 s"),("Humanizer","9 Artefakte entfernt, 0 Strukturmuster offen","1 s"),("Plattform-Check","0 Hashtags · kein Link · Zeile 1 = 64 Zeichen","0,1 s"),("Mensch-Score 84","PASS","")],
   term_end="Wartet auf dein Ja.",
@@ -134,7 +134,7 @@ T = {
   obj=[("\"AI text always sounds like AI.\"","That's why every draft runs through the humanizer: 223 stock phrases, invisible characters, dashes out, five checks, platform rules. You only see it at human score 70+.","#humanizer","See the check"),
        ("\"This must be complicated.\"","One prompt in Claude Code and Claude installs everything. Then you type a line like /li-post and an idea.","#how","How it runs"),
        ("\"One platform is like the other.\"","It isn't. LinkedIn punishes what Instagram rewards. That's why there are seven specialists, not one prompt.","#channels","The seven channels")],
-  term_label="You type one line", term_h="And the specialist gets to work.",
+  term_label="Live run", term_h="And the specialist gets to work.",
   term_cmd="/li-post proposals from 5 hours to 20 minutes with one template",
   term_steps=[("Voice loaded","voice.md, 3 own posts","0.4 s"),("Platform rules loaded","LinkedIn 2026, 21 hook formulas","0.2 s"),("3 hooks proposed","#17 time anchor · #12 comparison · #3 mistake","4 s"),("Draft written","1,240 chars, 1–3 line paragraphs","9 s"),("Humanizer","9 artifacts removed, 0 patterns open","1 s"),("Platform check","0 hashtags · no link · line 1 = 64 chars","0.1 s"),("Human score 84","PASS","")],
   term_end="Waiting for your yes.",
@@ -212,7 +212,7 @@ def page(t, depth, path_here, path_other, title, desc, body, og_img="assets/img/
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
-<meta name="claude:search" content="Product landing page and free course website for Social Agent Skills, a set of Claude Code skills for seven social media channels. Visitors read about the channels, the humanizer and the price, and work through six illustrated lessons. Cream editorial layout with bold condensed headlines and cut-paper robot illustrations.">
+<meta name="claude:search" content="Product landing page and free course website for Social Agent Skills, a set of Claude Code skills for seven social media channels. Visitors read about the channels, the humanizer and the price, and work through six illustrated lessons. Modern light layout with tight sans headlines, italic serif accents, a reach calculator and cut-paper robot illustrations per channel.">
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -231,11 +231,11 @@ def page(t, depth, path_here, path_other, title, desc, body, og_img="assets/img/
  <a class="l" href="{R(t['course_dir'] + '/')}">{t['nav_course']}</a>
  <a class="l" href="{R(t['home'] or './')}#faq">{t['nav_faq']}</a>
  <a class="lang" href="{R(path_other)}" hreflang="{t['other']}">{t['other_label']}</a>
- <a class="btn" href="{e(buy)}">{t['buy']} <span class="p"><span data-price>{price_str(t['lang'], lp)}</span></span></a>
+ <a class="btn buy" href="{e(buy)}">{t['buy']} <span class="p"><span data-price>{price_str(t['lang'], lp)}</span></span></a>
 </div></nav>
 {body}
 <footer><div class="wrap">
- <div><a class="logo" href="{R(t['home'] or './')}" style="color:#F5EFE6"><i>7</i>social agent skills</a><p style="margin-top:14px">{t['foot_about']}</p></div>
+ <div><a class="logo" href="{R(t['home'] or './')}"><i>7</i>social agent skills</a><p style="margin-top:14px;max-width:420px">{t['foot_about']}</p></div>
  <div><strong>{t['foot_links']}</strong><ul><li><a href="{CONFIG['free_repo']}">{t['gh_free']}</a></li><li><a href="{R(t['course_dir'] + '/')}">{t['nav_course']}</a></li><li><a href="{CONFIG['community']}">{t['community']}</a></li></ul></div>
  <div><strong>{t['foot_legal']}</strong><ul><li><a href="{R(t['imprint_dir'] + '/')}">{t['imprint']}</a></li><li><a href="{R(t['privacy_dir'] + '/')}">{t['privacy']}</a></li><li>{CONFIG['contact_mail']}</li></ul></div>
  <p class="fine">© 2026 Oliver Hees aka Aiianer · {t['fine']}</p>
@@ -245,223 +245,207 @@ def page(t, depth, path_here, path_other, title, desc, body, og_img="assets/img/
 """
 
 
+NEW = {
+ "de": dict(
+  hero_pill_b="Neu", hero_pill="90 Claude-Skills · 7 Kanäle · Stand Dez. 2026",
+  hero_h='Mehr Reichweite. Auf sieben Kanälen. <em>In deiner Stimme.</em>',
+  hero_p="KI-Posts verschenken 2026 messbar Reichweite. Social Agent Skills geben Claude einen Spezialisten pro Plattform: Er kennt die Reichweiten-Killer seines Kanals, schreibt wie du und prüft jeden Entwurf, bevor du ihn siehst. Gepostet wird erst nach deinem Ja.",
+  chips=[("✓","−57 %","KI-Klang vermieden"),("↗","+147 %","mehr Reichweite durch richtige Länge"),("7","87,5","Mensch-Score im Test")],
+  boost_h="Diese Fehler kosten dich gerade Reichweite. Die Skills machen sie nicht.",
+  boost_src="LinkedIn 2026 · MagicPost-Analyse von 1,2 Mio. Posts",
+  kills=[("−57 %","Text klingt nach KI"),("−53 %","mehr als ein Hashtag"),("−48 %","Link direkt im Post"),("−47 %","„Kommentiere KEYWORD“"),("−34 %","Frage als erster Satz")],
+  kill_fix="vermieden",
+  ba_label="Vorher / Nachher", ba_h='Gleiche Idee. <em>Anderes Ergebnis.</em>',
+  ba_p="Links der typische KI-Post: generisch, Floskeln, Link drin, fünf Hashtags. Rechts derselbe Gedanke vom Spezialisten: eigene Zahl, starker erster Satz, Plattform-Regeln eingehalten.",
+  ba_l="Ohne System", ba_r="Mit Social Agent Skills",
+  calc_label="Reichweiten-Rechner", calc_h='Wie viel Reichweite <em>verschenkst</em> du?',
+  calc_p="Trag deine Zahlen ein und hak an, was auf deine Posts zutrifft. Der Rechner zeigt, was dieselben Posts ohne diese Fehler grob bringen könnten.",
+  calc_posts="Posts pro Woche", calc_imp="Ø Impressionen pro Post", calc_mistakes="Was trifft auf deine Posts zu?",
+  calc_now="Jetzt pro Monat", calc_then="Ohne diese Fehler", calc_win="Zusätzliche Impressionen pro Monat",
+  calc_note="Grobe Schätzung auf Basis der LinkedIn-Messwerte oben. Effekte überlappen sich, darum zählt der größte Fehler voll, jeder weitere nur zu einem Viertel, und das Ganze ist auf das 2,5-Fache gedeckelt. Keine Garantie.",
+  funnel_h="Und so wird aus Reichweite Wachstum:",
+  funnel=["Mehr Menschen sehen deinen Post","Mehr davon klicken auf dein Profil","Ein Teil davon folgt dir","Jeder neue Follower sieht die nächsten Posts"],
+  ch_h='Sieben Spezialisten. <em>Jeder kennt seinen Kanal.</em>',
+  ch_p="LinkedIn bestraft, was Instagram belohnt. Darum gibt es nicht einen Prompt, sondern einen Profi pro Plattform, mit eigenem Regelwerk, eigenen Hook-Formeln und eigenem Playbook.",
+  how_h='Drei Schritte. <em>Dann läuft es.</em>',
+  term_h='Du tippst eine Zeile. <em>Der Spezialist arbeitet.</em>',
+  hum_h='Erst putzen. Dann messen. <em>Dann du.</em>',
+  inbox_h='Alles, was ein Social-Media-Team macht.',
+  price_h='Einmal zahlen. <em>Behalten.</em>', price_badge="Launch-Preis · endet in",
+  rest_h='Montags 30 Minuten. <em>Der Rest läuft.</em>',
+  course_h='Sechs Lektionen. <em>Kostenlos.</em> Ohne Anmeldung.',
+  faq_h='Fragen, die <em>immer</em> kommen.',
+ ),
+ "en": dict(
+  hero_pill_b="New", hero_pill="90 Claude skills · 7 channels · as of Dec 2026",
+  hero_h='More reach. On seven channels. <em>In your voice.</em>',
+  hero_p="AI posts measurably give away reach in 2026. Social Agent Skills give Claude one specialist per platform: it knows the reach killers of its channel, writes like you and checks every draft before you see it. Nothing posts until you say yes.",
+  chips=[("✓","−57 %","AI tone avoided"),("↗","+147 %","more reach from the right length"),("7","87.5","human score in our test")],
+  boost_h="These mistakes are costing you reach right now. The skills don't make them.",
+  boost_src="LinkedIn 2026 · MagicPost analysis of 1.2M posts",
+  kills=[("−57 %","post sounds like AI"),("−53 %","more than one hashtag"),("−48 %","link right in the post"),("−47 %","\"Comment KEYWORD\""),("−34 %","question as first line")],
+  kill_fix="avoided",
+  ba_label="Before / after", ba_h='Same idea. <em>Different result.</em>',
+  ba_p="Left, the typical AI post: generic, stock phrases, a link, five hashtags. Right, the same thought from the specialist: an own number, a strong first line, platform rules met.",
+  ba_l="Without a system", ba_r="With Social Agent Skills",
+  calc_label="Reach calculator", calc_h='How much reach are you <em>giving away?</em>',
+  calc_p="Enter your numbers and tick what applies to your posts. The calculator shows roughly what the same posts could get without those mistakes.",
+  calc_posts="Posts per week", calc_imp="Avg. impressions per post", calc_mistakes="What applies to your posts?",
+  calc_now="Now per month", calc_then="Without these mistakes", calc_win="Extra impressions per month",
+  calc_note="Rough estimate based on the LinkedIn measurements above. Effects overlap, so the biggest mistake counts fully, every further one only a quarter, and the total is capped at 2.5×. No guarantee.",
+  funnel_h="And that's how reach turns into growth:",
+  funnel=["More people see your post","More of them click your profile","Some of them follow you","Every new follower sees your next posts"],
+  ch_h='Seven specialists. <em>Each knows its channel.</em>',
+  ch_p="LinkedIn punishes what Instagram rewards. So there isn't one prompt, there's one pro per platform with its own rulebook, hook formulas and playbook.",
+  how_h='Three steps. <em>Then it runs.</em>',
+  term_h='You type one line. <em>The specialist works.</em>',
+  hum_h='Clean first. Then measure. <em>Then you.</em>',
+  inbox_h='Everything a social media team does.',
+  price_h='Pay once. <em>Keep it.</em>', price_badge="Launch price · ends in",
+  rest_h='30 minutes on Monday. <em>The rest runs.</em>',
+  course_h='Six lessons. <em>Free.</em> No sign-up.',
+  faq_h='Questions that <em>always</em> come up.',
+ ),
+}
+for _l in ("de", "en"):
+    T[_l].update(NEW[_l])
+
+KILL_P = [57, 53, 48, 47, 34]
+CH_IMG = {"li": "ch_li", "ig": "ch_ig", "tt": "ch_tt", "ys": "ch_ys", "fb": "ch_fb", "pin": "ch_pin", "x": "ch_x"}
+
+
 def landing(t):
     lang = t["lang"]
     buy = e(CONFIG["checkout_url"])
     lp, p = CONFIG["launch_price"], CONFIG["price"]
     depth = 0 if lang == "de" else 1
     R = lambda x: rel(depth, x)
-    cta = f"""<a class="btn" href="{buy}">{t['buy_full']} · <span data-price>{price_str(lang, lp)}</span> <s data-strike>{price_str(lang, p)}</s></a><div class="reassure">{t['reassure']}</div>"""
+    cta = f"""<a class="btn buy" href="{buy}">{t['buy_full']} · <span data-price>{price_str(lang, lp)}</span> <s data-strike>{price_str(lang, p)}</s> <span class="arr">→</span></a>"""
     ids = {"ch": "kanaele" if lang == "de" else "channels", "how": "so-gehts" if lang == "de" else "how"}
-    know = "".join(f"<li><strong>{e(n)}</strong><span>{e(x)}</span></li>" for n, x in t["know"])
-    obj = "".join(f"""<article><h3>{e(q)}</h3><p>{e(a)}</p><a href="{h if lang=='de' else h}">{e(l)} ↓</a></article>""" for q, a, h, l in t["obj"])
+    chips = "".join(f"""<div class="chip c{i+1}" aria-hidden="true"><span class="ic">{ic}</span><span><b>{v}</b>{e(l)}</span></div>""" for i, (ic, v, l) in enumerate(t["chips"]))
+    kills = "".join(f"""<li><b>{v}</b><span>{e(l)}</span><em>✓ {t['kill_fix']}</em></li>""" for v, l in t["kills"])
+    names = [n for _, n, *_ in CHANNELS]
+    logos = "".join(f"<span>{n}</span>" for n in names * 2)
+    checks_calc = "".join(f"""<label><input type="checkbox" data-pen="{pp}"{' checked' if i in (0, 2) else ''}><span>{e(l)}</span><span>{v}</span></label>""" for i, ((v, l), pp) in enumerate(zip(t["kills"], KILL_P)))
+    funnel = "".join(f"<li>{e(x)}</li>" for x in t["funnel"])
+    know = dict(t["know"])
+    chs = ""
+    for i, (k, n, cnt, w, de, en) in enumerate(CHANNELS):
+        big = ' class="big"' if i in (0, 1, 5, 6) else ""
+        chs += f"""<li{big}><img src="{R('assets/img/' + CH_IMG[k] + '.webp')}" alt="" loading="lazy" width="800" height="800"><div class="b"><div class="t"><h3>{n}</h3><span class="n"><b>{cnt}</b> {t['ch_skills']}</span></div><p class="fact">{e(know[n]).replace(' %', '\u00a0%')}</p><code>{w}</code></div></li>"""
     steps = "".join(f"""<li><span class="tick">✓</span><b>{e(a)}</b><em>{e(b)}</em><i>{e(c)}</i></li>""" for a, b, c in t["term_steps"])
-    how = "".join(f"<li><span class='n'>{i+1}</span><h3>{e(a)}</h3><p>{e(b)}</p></li>" for i, (a, b) in enumerate(t["how"]))
-    ch = "".join(f"""<li><div class="ct"><h3>{n}</h3><span class="cnt">{k}</span></div><p class="sk">{t['ch_skills']}</p><p>{e(de if lang=='de' else en)}</p><code>{t['ch_free']} {w}</code></li>""" for _, n, k, w, de, en in CHANNELS)
+    how = "".join(f"<li><span class='n'>0{i+1}</span><h3>{e(a)}</h3><p>{e(b)}</p></li>" for i, (a, b) in enumerate(t["how"]))
     stages = "".join(f"""<li class="{'ok' if v=='PASS' else 'bad'}"><span>{e(a)}</span><b>{b}</b><em>{v}</em></li>""" for a, b, v in t["hum_stages"])
     checks = "".join(f"""<li><span>{a}</span><div class="bar"><i style="width:{min(100,float(b.replace(',','.')))}%"></i></div><b>{b}</b></li>""" for a, b in t["hum_checks"])
     inbox = "".join(f"<li><h3>{e(a)}</h3><p>{e(b)}</p></li>" for a, b in t["inbox"])
-    rec = "".join(f"<li><span>✓ {e(a)}</span><span>✓</span></li>" for a, _ in t["receipt"])
+    rec = "".join(f"<li>{e(a)}</li>" for a, _ in t["receipt"])
     lessons = course_list(lang)
     cards = "".join(f"""<a class="lc" href="{R(t['course_dir'] + '/' + l['slug'] + '/')}"><img src="{R('assets/img/' + l['img'] + '.webp')}" alt="" loading="lazy" width="1200" height="675"><div><span>{t['lesson']} {i+1} · {l['minutes']} {t['minutes']}</span><h3>{e(l['title'])}</h3></div></a>""" for i, l in enumerate(lessons))
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
+    de_ = lang == "de"
     return f"""
 <main>
-<style>
-.hero{{padding:56px 0 72px}}
-.hero .wrap{{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}}
-.hero .k{{font-weight:700;color:var(--accent);margin-bottom:14px;display:block}}
-.hero p.lead{{font-size:19px;max-width:560px;color:#2D2838}}
-.hero .row{{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:26px 0 0}}
-.hero .free{{font-weight:700;text-decoration:none;border-bottom:2px solid var(--ink)}}
-.pricebadge{{display:inline-flex;gap:10px;align-items:center;background:#FCD34D;border:2px solid var(--ink);border-radius:14px;padding:8px 14px;font-weight:700;font-size:15px;margin-top:22px;transform:rotate(-1.5deg)}}
-.hero figure{{margin:0;position:relative}}
-.hero figure img{{border-radius:28px;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}}
-@media(max-width:900px){{.hero .wrap{{grid-template-columns:1fr}}.hero figure{{order:-1}}}}
-</style>
 <section class="hero"><div class="wrap">
  <div>
-  <span class="k">{t['hero_kicker']}</span>
-  <h1>{e(t['hero_h'])}</h1>
+  <a class="pill" href="#{ids['ch']}"><b>{t['hero_pill_b']}</b>{e(t['hero_pill'])}</a>
+  <h1>{t['hero_h']}</h1>
   <p class="lead">{e(t['hero_p'])}</p>
-  <div class="row">{cta}</div>
-  <div class="row"><a class="free" href="{R(t['course_dir'] + '/')}">{t['hero_free']}</a></div>
-  <div class="pricebadge" data-launch>⏳ {t['badge']} {price_str(lang, lp)} · {t['badge_ends']} <span data-cd>7d</span></div>
+  <div class="row">{cta}<a class="btn ghost" href="{R(t['course_dir'] + '/')}">{t['nav_course']}</a></div>
+  <div class="cdline" data-launch><span class="dot"></span>{t['badge']} {price_str(lang, lp)} · {t['badge_ends']} <b data-cd>7d</b> · {t['reassure'].split(' · ')[1]}</div>
  </div>
- <figure><img src="{R('assets/img/hero.webp')}" alt="" width="1400" height="1050" fetchpriority="high"></figure>
+ <figure><img src="{R('assets/img/boost.webp')}" alt="" width="1600" height="1200" fetchpriority="high">{chips}</figure>
 </div></section>
 
-<style>
-.know{{background:var(--card);border-block:2px solid var(--ink)}}
-.know ul{{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}}
-.know li{{border:2px solid var(--ink);border-radius:18px;padding:18px 20px;background:var(--bg);display:grid;gap:6px}}
-.know li strong{{font-family:Anton,sans-serif;font-weight:400;font-size:24px}}
-</style>
-<section class="know"><div class="wrap">
- <span class="label">{t['know_label']}</span><h2>{e(t['know_h'])}</h2><p style="max-width:640px">{e(t['know_p'])}</p>
- <ul>{know}</ul>
+<section class="boost"><div class="wrap">
+ <div class="head"><p>{e(t['boost_h'])}</p><small>{e(t['boost_src'])}</small></div>
+ <ul class="kills">{kills}</ul>
 </div></section>
 
-<style>
-.obj .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:28px}}
-.obj article{{background:var(--card);border:2px solid var(--ink);border-radius:22px;padding:26px;box-shadow:5px 5px 0 var(--ink)}}
-.obj article a{{font-weight:700;color:var(--accent);text-decoration:none}}
-</style>
-<section class="obj"><div class="wrap">
- <span class="label">{t['obj_label']}</span>
- <div class="grid">{obj}</div>
+<div class="logos" aria-hidden="true"><div>{logos}{logos}</div></div>
+
+<section class="ba"><div class="wrap">
+ <div class="top"><div><span class="label">{t['ba_label']}</span><h2>{t['ba_h']}</h2></div><p class="sub">{e(t['ba_p'])}</p></div>
+ <figure><img src="{R('assets/img/beforeafter.webp')}" alt="" loading="lazy" width="1400" height="787"><span class="tag l">{e(t['ba_l'])}</span><span class="tag r">{e(t['ba_r'])}</span></figure>
 </div></section>
 
-<style>
-.term .wrap{{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}}
-.box{{background:#0F0C16;border:2px solid #3A3347;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -30px #000}}
-.box .bar{{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid #2A2435}}
-.box .bar i{{width:12px;height:12px;border-radius:50%;background:#3A3347}}
-.box pre{{margin:0;padding:18px 20px 6px;color:#5EEAD4;font-size:15px;white-space:pre-wrap}}
-.box ol{{list-style:none;margin:0;padding:6px 20px 20px;display:grid;gap:10px;font-size:15px}}
-.box li{{display:grid;grid-template-columns:22px 1fr auto;column-gap:10px;align-items:baseline}}
-.box li .tick{{color:#4ADE80;font-weight:700}}
-.box li b{{color:#F5EFE6}} .box li em{{grid-column:2;color:#A69DB4;font-style:normal;font-size:14px}} .box li i{{grid-row:1;grid-column:3;color:#6B6278;font-style:normal;font-size:13px}}
-.box .end{{padding:14px 20px;border-top:1px solid #2A2435;color:#FCD34D;font-weight:700}}
-@media(max-width:900px){{.term .wrap{{grid-template-columns:1fr}}}}
-</style>
+<section class="calc dark" id="{'rechner' if de_ else 'calculator'}"><div class="wrap">
+ <div>
+  <span class="label">{t['calc_label']}</span><h2>{t['calc_h']}</h2><p class="sub">{e(t['calc_p'])}</p>
+  <p style="margin:30px 0 0;font-weight:550">{e(t['funnel_h'])}</p>
+  <ol class="funnel">{funnel}</ol>
+ </div>
+ <div class="cbox" data-calc>
+  <div class="field"><label for="c-posts">{t['calc_posts']} <output data-o="posts">3</output></label><input id="c-posts" type="range" min="1" max="14" value="3" data-i="posts"></div>
+  <div class="field"><label for="c-imp">{t['calc_imp']}</label><input id="c-imp" type="number" min="0" step="100" value="1200" inputmode="numeric" data-i="imp"></div>
+  <h3>{t['calc_mistakes']}</h3>
+  <div class="checks">{checks_calc}</div>
+  <div class="result">
+   <div><small>{t['calc_now']}</small><b data-r="now">0</b></div>
+   <div><small>{t['calc_then']}</small><b data-r="then">0</b></div>
+   <div class="win"><small>{t['calc_win']}</small><b data-r="win">+0</b></div>
+  </div>
+  <p class="reassure">{e(t['calc_note'])}</p>
+ </div>
+</div></section>
+
+<section class="channels" id="{ids['ch']}"><div class="wrap">
+ <span class="label">{t['ch_label']}</span><h2>{t['ch_h']}</h2><p class="sub">{e(t['ch_p'])}</p>
+ <ul class="chs">{chs}</ul>
+ <div style="margin-top:36px;display:flex;gap:12px;flex-wrap:wrap">{cta}</div>
+</div></section>
+
 <section class="term dark"><div class="wrap">
- <div><span class="label">{t['term_label']}</span><h2>{e(t['term_h'])}</h2><p class="reassure">{e(t['term_note'])}</p></div>
+ <div><span class="label">{t['term_label']}</span><h2>{t['term_h']}</h2><p class="reassure">{e(t['term_note'])}</p></div>
  <div class="box"><div class="bar"><i></i><i></i><i></i></div><pre>&gt; {e(t['term_cmd'])}</pre><ol>{steps}</ol><div class="end">● {e(t['term_end'])}</div></div>
 </div></section>
 
-<style>
-.how ol{{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}}
-.how li{{border-top:3px solid var(--ink);padding-top:18px}}
-.how .n{{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff;font-family:Anton,sans-serif;font-size:24px;margin-bottom:14px;border:2px solid var(--ink)}}
-</style>
 <section class="how" id="{ids['how']}"><div class="wrap">
- <span class="label">{t['how_label']}</span><h2>{e(t['how_h'])}</h2>
- <ol>{how}</ol>
- <div style="margin-top:36px">{cta}</div>
+ <span class="label">{t['how_label']}</span><h2>{t['how_h']}</h2>
+ <ol class="steps">{how}</ol>
 </div></section>
 
-<style>
-.ch{{background:var(--card);border-block:2px solid var(--ink)}}
-.ch ul{{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}}
-.ch li{{border:2px solid var(--ink);border-radius:20px;padding:20px;background:var(--bg);display:flex;flex-direction:column}}
-.ch .ct{{display:flex;justify-content:space-between;align-items:baseline;gap:10px}}
-.ch .ct h3{{margin:0}}
-.ch .cnt{{font-family:Anton,sans-serif;font-size:40px;color:var(--accent);line-height:1}}
-.ch .sk{{font-size:13px;color:var(--muted);margin:0 0 8px;text-align:right}}
-.ch code{{margin-top:auto;font-size:14px;background:var(--ink);color:#5EEAD4;padding:6px 10px;border-radius:8px;align-self:flex-start}}
-</style>
-<section class="ch" id="{ids['ch']}"><div class="wrap">
- <span class="label">{t['ch_label']}</span><h2>{e(t['ch_h'])}</h2>
- <ul>{ch}</ul>
+<section class="hum" id="humanizer" style="padding-top:20px"><div class="wrap">
+ <div><span class="label">{t['hum_label']}</span><h2>{t['hum_h']}</h2><p class="sub">{e(t['hum_p'])}</p><ol class="st">{stages}</ol><p class="reassure">{e(t['hum_note'])}</p></div>
+ <div class="panel"><h3>{'MENSCH-SCORE · STUFE 3' if de_ else 'HUMAN SCORE · STAGE 3'}</h3><ul>{checks}</ul><div class="tot"><span>{'Gesamt' if de_ else 'Overall'}</span><span>{'87,5' if de_ else '87.5'} · PASS</span></div></div>
 </div></section>
 
-<style>
-.hum .wrap{{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}}
-.hum .st{{list-style:none;margin:24px 0;padding:0;display:grid;gap:10px}}
-.hum .st li{{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;border:2px solid var(--ink);border-radius:14px;padding:12px 16px;background:var(--card)}}
-.hum .st b{{font-family:Anton,sans-serif;font-weight:400;font-size:30px}}
-.hum .st em{{font-style:normal;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px;color:#fff}}
-.hum .st .bad em{{background:var(--bad)}} .hum .st .ok em{{background:var(--ok)}}
-.hum .st .ok{{box-shadow:5px 5px 0 var(--ok)}}
-.panel{{background:#0F0C16;color:#F5EFE6;border-radius:20px;padding:24px;border:2px solid var(--ink)}}
-.panel h3{{color:#5EEAD4;font-size:24px}}
-.panel ul{{list-style:none;margin:0;padding:0;display:grid;gap:14px}}
-.panel li{{display:grid;grid-template-columns:120px 1fr 48px;gap:12px;align-items:center;font-size:14px}}
-.panel .bar{{height:12px;background:#2A2435;border-radius:6px;overflow:hidden}}
-.panel .bar i{{display:block;height:100%;background:linear-gradient(90deg,#22D3EE,#4ADE80)}}
-.panel li b{{text-align:right}}
-.panel .tot{{margin-top:18px;border-top:1px solid #3A3347;padding-top:14px;display:flex;justify-content:space-between;font-weight:700}}
-.panel .tot span:last-child{{color:#4ADE80}}
-.hum figure{{margin:24px 0 0}} .hum figure img{{border-radius:20px;border:2px solid var(--ink)}}
-@media(max-width:900px){{.hum .wrap{{grid-template-columns:1fr}}}}
-</style>
-<section class="hum" id="humanizer"><div class="wrap">
- <div><span class="label">{t['hum_label']}</span><h2>{e(t['hum_h'])}</h2><p>{e(t['hum_p'])}</p><ol class="st">{stages}</ol><p class="reassure">{e(t['hum_note'])}</p></div>
- <div><div class="panel"><h3>{'MENSCH-SCORE' if lang=='de' else 'HUMAN SCORE'} · {'Stufe 3' if lang=='de' else 'stage 3'}</h3><ul>{checks}</ul><div class="tot"><span>{'Gesamt' if lang=='de' else 'Overall'}</span><span>87,5 · PASS</span></div></div>
- <figure><img src="{R('assets/img/l5.webp')}" alt="" loading="lazy" width="1200" height="675"></figure></div>
+<section class="inbox" style="padding-top:20px"><div class="wrap">
+ <span class="label">{t['inbox_label']}</span><h2>{t['inbox_h']}</h2>
+ <ul class="inside">{inbox}</ul>
 </div></section>
 
-<style>
-.inbox ul{{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;border:2px solid #F5EFE6;border-radius:20px;overflow:hidden}}
-.inbox li{{padding:22px;border:1px solid #3A3347}}
-.inbox h3{{color:#C4B5FD;font-size:24px}}
-.inbox li p{{margin:0;color:#D9D2E3;font-size:15px}}
-</style>
-<section class="inbox dark"><div class="wrap">
- <span class="label">{t['inbox_label']}</span><h2>{e(t['inbox_h'])}</h2>
- <ul>{inbox}</ul>
+<section class="price" id="preis" style="padding-top:20px"><div class="wrap">
+ <div><span class="label">{t['price_label']}</span><h2>{t['price_h']}</h2><p class="sub">{e(t['reassure'])}</p><p class="reassure"><a href="{CONFIG['free_repo']}">{e(t['vs_free'])}</a></p></div>
+ <div class="pcard">
+  <div class="top"><strong>Social Agent Skills Pro</strong><span class="badge" data-launch>{t['price_badge']} <span data-cd>7d</span></span></div>
+  <div class="amt"><b data-price>{price_str(lang, lp)}</b><s data-strike>{price_str(lang, p)}</s></div>
+  <div class="reassure" style="margin:0">{t['receipt_once']}</div>
+  <ul>{rec}</ul>
+  {cta}
+ </div>
 </div></section>
 
-<style>
-.price .wrap{{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}}
-.receipt{{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:28px 26px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;box-shadow:8px 8px 0 var(--ink);max-width:460px;justify-self:center;width:100%;position:relative}}
-.receipt h3{{font-family:ui-monospace,Menlo,monospace;font-size:16px;text-align:center;letter-spacing:2px}}
-.receipt ul{{list-style:none;margin:0;padding:0 0 14px;border-bottom:2px dashed var(--ink);display:grid;gap:8px}}
-.receipt li{{display:flex;justify-content:space-between;gap:12px}}
-.receipt .t{{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0 4px;font-weight:700;font-size:18px}}
-.receipt .t b{{font-size:34px;font-family:Anton,sans-serif;font-weight:400}}
-.receipt .t s{{color:var(--muted);font-size:18px;margin-right:8px}}
-.receipt .o{{text-align:right;color:var(--muted);font-size:13px}}
-.receipt .th{{text-align:center;margin-top:16px;font-size:13px;color:var(--muted)}}
-@media(max-width:900px){{.price .wrap{{grid-template-columns:1fr}}}}
-</style>
-<section class="price" id="preis"><div class="wrap">
- <div><span class="label">{t['price_label']}</span><h2>{e(t['price_h'])}</h2><div style="margin-top:22px">{cta}</div><p class="reassure" style="margin-top:22px"><a href="{CONFIG['free_repo']}">{e(t['vs_free'])}</a></p></div>
- <div class="receipt"><h3>SOCIAL AGENT SKILLS PRO</h3><ul>{rec}</ul><div class="t"><span>{t['receipt_total']}</span><span><s data-strike>{price_str(lang, p)}</s><b data-price>{price_str(lang, lp)}</b></span></div><div class="o">{t['receipt_once']}</div><div class="th">{t['receipt_thanks']}</div></div>
-</div></section>
-
-<style>
-.rest{{background:var(--card);border-block:2px solid var(--ink)}}
-.rest .wrap{{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}}
-.rest img{{border-radius:24px;border:2px solid var(--ink)}}
-@media(max-width:900px){{.rest .wrap{{grid-template-columns:1fr}}}}
-</style>
-<section class="rest"><div class="wrap">
+<section class="rest" style="padding-top:20px"><div class="wrap">
  <img src="{R('assets/img/rest.webp')}" alt="" loading="lazy" width="1200" height="675">
- <div><span class="label">{t['rest_label']}</span><h2>{e(t['rest_h'])}</h2><p>{e(t['rest_p'])}</p><p class="reassure">{e(t['rest_req'])}</p></div>
+ <div><span class="label">{t['rest_label']}</span><h2>{t['rest_h']}</h2><p class="sub">{e(t['rest_p'])}</p><p class="reassure">{e(t['rest_req'])}</p></div>
 </div></section>
 
-<style>
-.course .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:28px}}
-.lc{{display:block;text-decoration:none;background:var(--card);border:2px solid var(--ink);border-radius:20px;overflow:hidden;transition:transform .15s}}
-.lc:hover{{transform:translateY(-3px)}}
-.lc div{{padding:16px 18px 20px}}
-.lc span{{font-size:13px;font-weight:700;color:var(--accent)}}
-.lc h3{{font-size:24px;margin:6px 0 0}}
-</style>
-<section class="course" id="kurs"><div class="wrap">
- <span class="label">{t['course_label']}</span><h2>{e(t['course_h'])}</h2><p style="max-width:620px">{e(t['course_p'])}</p>
- <div class="grid">{cards}</div>
- <div style="margin-top:30px"><a class="btn ghost" href="{R(t['course_dir'] + '/')}">{t['course_cta']} →</a></div>
+<section class="course" id="kurs" style="padding-top:20px"><div class="wrap">
+ <span class="label">{t['course_label']}</span><h2>{t['course_h']}</h2><p class="sub">{e(t['course_p'])}</p>
+ <div class="cgrid">{cards}</div>
+ <div style="margin-top:30px"><a class="btn ghost" href="{R(t['course_dir'] + '/')}">{t['course_cta']} <span class="arr">→</span></a></div>
 </div></section>
 
-<style>
-.faq details{{border-bottom:2px solid var(--ink);padding:18px 0}}
-.faq summary{{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center}}
-.faq summary::-webkit-details-marker{{display:none}}
-.faq summary::after{{content:"+";font-family:Anton,sans-serif;font-size:30px;color:var(--accent)}}
-.faq details[open] summary::after{{content:"–"}}
-.faq details p{{margin:10px 0 0;max-width:760px;color:#2D2838}}
-.faq .list{{margin-top:22px;border-top:2px solid var(--ink)}}
-</style>
-<section class="faq" id="faq"><div class="wrap">
- <span class="label">{t['faq_label']}</span><h2>{e(t['faq_h'])}</h2>
- <div class="list">{faq}</div>
+<section class="faq" id="faq" style="padding-top:20px"><div class="wrap">
+ <div><span class="label">{t['faq_label']}</span><h2>{t['faq_h']}</h2></div>
+ <div>{faq}</div>
 </div></section>
 
-<style>
-.final{{text-align:center;background:var(--accent);color:#fff;border-top:2px solid var(--ink)}}
-.final h2{{font-size:clamp(40px,6vw,76px)}}
-.final .cd{{font-family:Anton,sans-serif;font-size:clamp(48px,8vw,104px);line-height:1;margin:6px 0 18px}}
-.final .btn{{background:#FCD34D;color:var(--ink)}}
-.final .reassure{{color:#EDE9FE}}
-</style>
-<section class="final"><div class="wrap">
+<section class="final dark"><div class="wrap">
  <h2 data-final-h>{e(t['final_h'])}</h2>
  <div class="cd" data-cd-big>7d 00h 00m</div>
- <p data-final-after>{e(t['final_after'].format(p=p))}</p>
- <div style="display:flex;flex-direction:column;align-items:center">{cta}</div>
+ <p data-final-after style="color:#A8A3B3">{e(t['final_after'].format(p=p))}</p>
+ <div class="row">{cta}<div class="reassure">{t['reassure']}</div></div>
 </div></section>
 </main>"""
 
@@ -486,34 +470,7 @@ def md_html(src):
     return h
 
 
-COURSE_CSS = """<style>
-.ch-head{padding:54px 0 30px}
-.ch-head .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.ch-head img{border-radius:24px;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
-.ch-head .k{font-weight:700;color:var(--accent)}
-@media(max-width:900px){.ch-head .wrap{grid-template-columns:1fr}}
-.lesson .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;padding-bottom:80px}
-@media(max-width:980px){.lesson .wrap{grid-template-columns:1fr}}
-.prose{max-width:720px}
-.prose h2{font-size:clamp(28px,3.4vw,40px);margin-top:1.4em}
-.prose ul,.prose ol{padding-left:22px} .prose li{margin:.35em 0}
-.prose blockquote{margin:1.4em 0;padding:18px 22px;background:var(--card);border:2px solid var(--ink);border-radius:16px;box-shadow:4px 4px 0 var(--accent);font-weight:600}
-.prose blockquote p{margin:0}
-.prose pre.code{background:#0F0C16;color:#E9E4F2;border-radius:14px;padding:18px;font-size:14px;line-height:1.55;border:2px solid var(--ink)}
-.prose :not(pre)>code{background:#EDE4D5;padding:2px 6px;border-radius:6px;font-size:.9em}
-.prose table{border-collapse:collapse;width:100%;margin:1em 0;background:var(--card);border:2px solid var(--ink)}
-.prose th,.prose td{border:1px solid var(--line);padding:10px 12px;text-align:left}
-.prose p:last-child strong:first-child{background:#FCD34D;padding:2px 6px;border-radius:6px}
-.side{position:sticky;top:96px;align-self:start;display:grid;gap:16px}
-.side nav{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px}
-.side nav ol{margin:0;padding-left:20px;display:grid;gap:8px;font-size:15px}
-.side nav a{text-decoration:none} .side nav a[aria-current]{font-weight:700;color:var(--accent)}
-.side .pro{background:var(--dark);color:#F5EFE6;border-radius:18px;padding:20px}
-.side .pro h3{color:#C4B5FD;font-size:24px}
-.side .pro .btn{font-size:15px;padding:12px 18px;min-height:44px}
-.pager{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:44px;border-top:2px solid var(--ink);padding-top:22px}
-.pager a{font-weight:700;text-decoration:none}
-</style>"""
+COURSE_CSS = ""
 
 
 def course_pages(t):
@@ -528,14 +485,9 @@ def course_pages(t):
     # Übersicht
     depth = base.count("/") + 1
     R = lambda x: rel(depth, x)
-    cards = "".join(f"""<a class="lc" href="{l['slug']}/"><img src="{R('assets/img/' + l['img'] + '.webp')}" alt="" loading="lazy" width="1200" height="675"><div><span>{t['lesson']} {i+1} · {l['minutes']} {t['minutes']}</span><h3>{e(l['title'])}</h3><p style="margin:8px 0 0;font-size:15px;color:var(--muted)">{e(l['short'])}</p></div></a>""" for i, l in enumerate(lessons))
-    body = f"""<main>{COURSE_CSS}<style>
-.course .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:28px}}
-.lc{{display:block;text-decoration:none;background:var(--card);border:2px solid var(--ink);border-radius:20px;overflow:hidden}}
-.lc div{{padding:16px 18px 20px}} .lc span{{font-size:13px;font-weight:700;color:var(--accent)}} .lc h3{{font-size:24px;margin:6px 0 0}}
-</style>
-<section class="ch-head"><div class="wrap"><div><span class="k">{t['course_label']} · 6 × 5–10 {t['minutes']}</span><h1>{e(t['course_h'])}</h1><p style="font-size:19px">{e(t['course_p'])}</p><a class="btn" href="{lessons[0]['slug']}/">{t['course_cta']} →</a></div><img src="{R('assets/img/l1.webp')}" alt="" width="1200" height="675"></div></section>
-<section class="course" style="padding-top:20px"><div class="wrap"><div class="grid">{cards}</div></div></section></main>"""
+    cards = "".join(f"""<a class="lc" href="{l['slug']}/"><img src="{R('assets/img/' + l['img'] + '.webp')}" alt="" loading="lazy" width="1200" height="675"><div><span>{t['lesson']} {i+1} · {l['minutes']} {t['minutes']}</span><h3>{e(l['title'])}</h3><p>{e(l['short'])}</p></div></a>""" for i, l in enumerate(lessons))
+    body = f"""<main>{COURSE_CSS}<section class="ch-head"><div class="wrap"><div><span class="k">{t['course_label']} · 6 × 5–10 {t['minutes']}</span><h1>{t['course_h']}</h1><p style="font-size:19px">{e(t['course_p'])}</p><a class="btn buy" href="{lessons[0]['slug']}/">{t['course_cta']} <span class="arr">→</span></a></div><img src="{R('assets/img/l1.webp')}" alt="" width="1200" height="675"></div></section>
+<section class="course" style="padding-top:20px"><div class="wrap"><div class="cgrid">{cards}</div></div></section></main>"""
     out[f"{base}/index.html"] = page(t, depth, f"{base}/", f"{other['course_dir']}/", t["course_title"], t["course_desc"], body)
     # Lektionen
     depth = base.count("/") + 2
@@ -549,7 +501,7 @@ def course_pages(t):
 <section class="lesson" style="padding-top:10px"><div class="wrap">
  <article class="prose">{md_html(l['body'])}<div class="pager">{prev}{nxt}</div></article>
  <aside class="side"><nav><strong>{t['course_label']}</strong><ol>{toc}</ol></nav>
-  <div class="pro"><h3>{e(t['course_side_h'])}</h3><p style="font-size:15px">{e(t['course_side_p'])}</p><a class="btn" href="{buy}">{t['buy']} · <span data-price>{price_str(lang, lp)}</span></a></div></aside>
+  <div class="pro"><h3>{e(t['course_side_h'])}</h3><p style="font-size:15px">{e(t['course_side_p'])}</p><a class="btn buy" href="{buy}">{t['buy']} · <span data-price>{price_str(lang, lp)}</span></a></div></aside>
 </div></section></main>"""
         op = f"{other['course_dir']}/{olessons[i]['slug']}/"
         out[f"{base}/{l['slug']}/index.html"] = page(t, depth, f"{base}/{l['slug']}/", op, f"{l['title']} · {t['course_label']}", l["short"], body)
@@ -599,8 +551,7 @@ def legal_pages(t):
         title, body = LEGAL[lang][key]
         path = t[dkey]
         depth = path.count("/") + 1
-        content = f"""<main><style>.legal{{padding:64px 0 90px}}.legal .wrap{{max-width:780px}}.legal h2{{font-size:28px;margin-top:1.4em}}.todo{{background:#FCD34D;padding:2px 6px;border-radius:6px;font-weight:600}}</style>
-<section class="legal"><div class="wrap">{body.format(mail=CONFIG['contact_mail'])}</div></section></main>"""
+        content = f"""<main><section class="legal"><div class="wrap">{body.format(mail=CONFIG['contact_mail'])}</div></section></main>"""
         out[f"{path}/index.html"] = page(t, depth, f"{path}/", f"{other[dkey]}/", f"{title} · Social Agent Skills", title, content)
     return out
 
@@ -626,9 +577,26 @@ function tick(){
   return true;
 }
 if(tick())setInterval(tick,1000);
+const c=document.querySelector('[data-calc]');
+if(c){
+  const nf=new Intl.NumberFormat(de?'de-DE':'en-US');
+  const g=s=>c.querySelector(s);
+  function run(){
+    const posts=+g('[data-i=posts]').value, imp=Math.max(0,+g('[data-i=imp]').value||0);
+    g('[data-o=posts]').textContent=posts;
+    const pens=[...c.querySelectorAll('[data-pen]')].filter(x=>x.checked).map(x=>+x.dataset.pen/100).sort((a,b)=>b-a);
+    let P=pens.length?pens[0]+pens.slice(1).reduce((s,x)=>s+x*.25,0):0;
+    P=Math.min(P,.6);
+    const now=Math.round(posts*4.33*imp), then=Math.round(now/(1-P));
+    g('[data-r=now]').textContent=nf.format(now);
+    g('[data-r=then]').textContent=nf.format(then);
+    g('[data-r=win]').textContent='+'+nf.format(then-now);
+  }
+  c.addEventListener('input',run);run();
+}
 }"""
 
-FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#17131F"/><text x="32" y="45" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="38" fill="#5EEAD4">7</text></svg>"""
+FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="16" fill="#0E0D12"/><text x="32" y="44" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="34" fill="#C6F432">7</text></svg>"""
 
 
 def build():
