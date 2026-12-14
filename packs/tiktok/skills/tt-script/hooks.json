@@ -1,0 +1,233 @@
+{
+ "version": "1.0-de",
+ "note": "22 TikTok-Hooks 2026. Sekunde 0 entscheidet. Drei Spuren gleichzeitig: gesprochen, Overlay, erstes Bild. Bei Suchvideos: die Suchfrage selbst ist der beste Hook.",
+ "rules": [
+  "Sekunde 0 ist Inhalt: keine Begrüßung, kein Logo.",
+  "Suchbegriff in den ersten 5 Sekunden aussprechen.",
+  "Overlay unter 55 Zeichen, mittlere Bildzone.",
+  "Bildwechsel alle 2-3 Sekunden.",
+  "Jeder Hook verspricht genau eine Sache, die das Video einlöst."
+ ],
+ "hooks": [
+  {
+   "id": 1,
+   "name": "Ergebnis zuerst",
+   "spoken_template": "Endergebnis zeigen, dann 'So geht's.'",
+   "overlay": "So hab ich das gemacht",
+   "first_frame": "Fertiges Ergebnis groß im Bild",
+   "example": "Das hier hat mich 10 Minuten gekostet. Ich zeig dir wie.",
+   "best_for": "Tutorials",
+   "trap": "Ergebnis nicht stark genug"
+  },
+  {
+   "id": 2,
+   "name": "Suchfrage beantworten",
+   "spoken_template": "Die Suchanfrage wörtlich aussprechen und sofort beantworten.",
+   "overlay": "{Suchfrage}?",
+   "first_frame": "Text der Frage, du nickst",
+   "example": "Wie schreibt man ein Angebot mit ChatGPT? So, in drei Schritten.",
+   "best_for": "Suchtraffic, Langläufer",
+   "trap": "Antwort erst nach 10 Sekunden"
+  },
+  {
+   "id": 3,
+   "name": "Stopp-Ansage",
+   "spoken_template": "'Hör auf, {X} zu machen.'",
+   "overlay": "Hör auf damit",
+   "first_frame": "Kopfschütteln, Hand hoch",
+   "example": "Hör auf, deine Rechnungen per Hand zu schreiben.",
+   "best_for": "Shares an Betroffene",
+   "trap": "Fehler, den keiner macht"
+  },
+  {
+   "id": 4,
+   "name": "Zahl zuerst",
+   "spoken_template": "'{Zahl} {Ergebnis} in {Zeit}.'",
+   "overlay": "{Zahl}",
+   "first_frame": "Screenshot der Zahl",
+   "example": "1.200 Euro in 9 Tagen. Mit einem einzigen Video.",
+   "best_for": "Proof",
+   "trap": "Zahl ohne Beleg"
+  },
+  {
+   "id": 5,
+   "name": "POV",
+   "spoken_template": "'POV: {Situation der Zielgruppe}'",
+   "overlay": "POV: ...",
+   "first_frame": "Gespielte Reaktion",
+   "example": "POV: Dein Kunde schreibt 'kurze Frage' um 22 Uhr.",
+   "best_for": "Wiedererkennung, Shares",
+   "trap": "Ausgelutschter POV"
+  },
+  {
+   "id": 6,
+   "name": "Story-Zeit",
+   "spoken_template": "'Storytime: {Absurder erster Satz}.'",
+   "overlay": "Storytime",
+   "first_frame": "Nah, erzählend",
+   "example": "Storytime: Mein erster Kunde hat mich mit Gutscheinen bezahlt.",
+   "best_for": "Wiedergabezeit, Kommentare",
+   "trap": "Pointe zu spät"
+  },
+  {
+   "id": 7,
+   "name": "Ich hab's getestet",
+   "spoken_template": "'Ich hab {X} {Zeit} lang getestet.'",
+   "overlay": "{Zeit} getestet",
+   "first_frame": "Kalender/Timeline",
+   "example": "Ich hab 30 Tage lang nur KI meine Mails schreiben lassen.",
+   "best_for": "Neugier, Saves",
+   "trap": "Kein klares Ergebnis"
+  },
+  {
+   "id": 8,
+   "name": "Du-bist-gemeint",
+   "spoken_template": "'Wenn du {konkrete Lage}, schau das.'",
+   "overlay": "Für dich, wenn ...",
+   "first_frame": "Zeigefinger zur Kamera",
+   "example": "Wenn du selbstständig bist und keine Zeit für Social Media hast: das hier.",
+   "best_for": "Shares innerhalb der Zielgruppe",
+   "trap": "Zu breit"
+  },
+  {
+   "id": 9,
+   "name": "Unpopuläre Meinung",
+   "spoken_template": "'Unpopuläre Meinung: {Position}.'",
+   "overlay": "Unpopuläre Meinung",
+   "first_frame": "Ernster Blick",
+   "example": "Unpopuläre Meinung: Du brauchst keine Website.",
+   "best_for": "Kommentare",
+   "trap": "Keine echte Position"
+  },
+  {
+   "id": 10,
+   "name": "Geheimtipp",
+   "spoken_template": "'Das weiß kaum jemand über {Tool/Thema}.'",
+   "overlay": "Kaum einer weiß das",
+   "first_frame": "Bildschirm mit Zoom",
+   "example": "Kaum einer weiß, dass Excel das hier seit 2024 kann.",
+   "best_for": "Saves",
+   "trap": "Bekanntes als Geheimnis"
+  },
+  {
+   "id": 11,
+   "name": "Antwort auf Kommentar",
+   "spoken_template": "Kommentar-Sticker, dann Antwort.",
+   "overlay": "Antwort an @...",
+   "first_frame": "Kommentar-Bubble",
+   "example": "Jemand fragt, ob das kostenlos geht. Ja. Pass auf.",
+   "best_for": "Bindung, Serie",
+   "trap": "Frage ohne Interesse für andere"
+  },
+  {
+   "id": 12,
+   "name": "Vorher/Nachher",
+   "spoken_template": "Vorher, Schnitt auf Beat, Nachher.",
+   "overlay": "Vorher / Nachher",
+   "first_frame": "Split oder Jump-Cut",
+   "example": "Mein Schreibtisch letzte Woche. Mein Schreibtisch heute.",
+   "best_for": "Transformation",
+   "trap": "Unterschied klein"
+  },
+  {
+   "id": 13,
+   "name": "Teil X von Y",
+   "spoken_template": "'Teil 3 von 10: {Titel}.'",
+   "overlay": "Teil 3/10",
+   "first_frame": "Nummer groß",
+   "example": "Teil 3 von 10: KI-Tools, die ich wirklich bezahle.",
+   "best_for": "Serien, Profil-Views",
+   "trap": "Serie nicht fortgesetzt"
+  },
+  {
+   "id": 14,
+   "name": "Fehler-Geständnis",
+   "spoken_template": "'Mein teuerster Fehler: {X}.'",
+   "overlay": "Mein teuerster Fehler",
+   "first_frame": "Ehrlich, ruhig",
+   "example": "Mein teuerster Fehler als Selbstständiger hat 14.000 Euro gekostet.",
+   "best_for": "Vertrauen",
+   "trap": "Fake-Demut"
+  },
+  {
+   "id": 15,
+   "name": "Unterbrechung",
+   "spoken_template": "Unerwartetes Bild/Geräusch in Sekunde 0.",
+   "overlay": "—",
+   "first_frame": "Etwas fällt, knallt",
+   "example": "(Stift fällt) Das war mein Zeitplan bis gestern.",
+   "best_for": "Feed-Stopper",
+   "trap": "Effekt ohne Bezug"
+  },
+  {
+   "id": 16,
+   "name": "Liste kurz",
+   "spoken_template": "'3 {Dinge}, die {Ergebnis}.'",
+   "overlay": "3 Dinge",
+   "first_frame": "Nummer im Bild, schnelle Schnitte",
+   "example": "Drei Apps, die mein Handy wieder nützlich machen.",
+   "best_for": "Saves",
+   "trap": "Mehr als 5 Punkte"
+  },
+  {
+   "id": 17,
+   "name": "Mythos",
+   "spoken_template": "'{Annahme}? Falsch.'",
+   "overlay": "Mythos",
+   "first_frame": "Stempel 'Falsch'",
+   "example": "Mehr posten bringt mehr Views? Falsch.",
+   "best_for": "Aufklärung",
+   "trap": "Kein Beleg"
+  },
+  {
+   "id": 18,
+   "name": "Ich vs. Ich",
+   "spoken_template": "Du spielst zwei Versionen von dir.",
+   "overlay": "Ich vor 2 Jahren vs. heute",
+   "first_frame": "Zwei Rollen, Schnitt",
+   "example": "Ich vor zwei Jahren beim Kundentermin. Und ich heute.",
+   "best_for": "Humor, Shares",
+   "trap": "Zu lang gespielt"
+  },
+  {
+   "id": 19,
+   "name": "Live-Reaktion",
+   "spoken_template": "Du reagierst auf etwas im Bild (Green Screen).",
+   "overlay": "Ich reagiere auf ...",
+   "first_frame": "Green Screen mit Screenshot",
+   "example": "Die Bank verlangt dafür 9,90 im Monat. Lass mich kurz.",
+   "best_for": "Meinung, Kommentare",
+   "trap": "Fremdinhalt ohne eigenen Beitrag"
+  },
+  {
+   "id": 20,
+   "name": "Schritt 1 sofort",
+   "spoken_template": "'Schritt 1:' ohne Einleitung.",
+   "overlay": "Schritt 1",
+   "first_frame": "Hände/Screen in Aktion",
+   "example": "Schritt eins: Öffne die Einstellungen, ganz unten.",
+   "best_for": "Abschlussquote",
+   "trap": "Zu viele Schritte"
+  },
+  {
+   "id": 21,
+   "name": "Wette",
+   "spoken_template": "'Ich wette, du {macht X falsch}.'",
+   "overlay": "Wette?",
+   "first_frame": "Schulterzucken",
+   "example": "Ich wette, du speicherst deine Passwörter noch im Browser.",
+   "best_for": "Neugier",
+   "trap": "Vorwurf statt Hilfe"
+  },
+  {
+   "id": 22,
+   "name": "Frage mit Gabel",
+   "spoken_template": "'{A} oder {B}? Ich hab beides getestet.'",
+   "overlay": "A oder B?",
+   "first_frame": "Zwei Objekte in den Händen",
+   "example": "Notion oder Excel? Ich hab beides ein Jahr genutzt.",
+   "best_for": "Kommentare",
+   "trap": "Keine Auflösung"
+  }
+ ]
+}

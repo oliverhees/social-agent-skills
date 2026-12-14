@@ -1,0 +1,23 @@
+{
+ "platform": "X", "default_field": "post", "count_mode": "x", "hashtag_hard_max": 30,
+ "fields": {
+  "post": {"label": "Post (ohne Premium, X-gewichtet)", "max_chars": 280, "ideal": [70, 260], "hook_max": 120, "hashtags": [0, 1], "links": "warn", "links_msg": "Link in die erste eigene Antwort. Link-Posts werden beobachtbar weniger verteilt.", "emoji_max": 2},
+  "long_post": {"label": "Langer Post (Premium, bis 25.000)", "max_chars": 25000, "ideal": [600, 3500], "hook_max": 280, "hashtags": [0, 1], "links": "warn", "links_msg": "Link ans Ende oder in die Antwort.", "emoji_max": 3},
+  "thread_post": {"label": "Einzelner Thread-Teil", "max_chars": 280, "ideal": [80, 270], "hook_max": 140, "hashtags": [0, 0], "links": "warn", "links_msg": "Links nur im letzten Teil oder in einer Antwort.", "emoji_max": 1},
+  "reply": {"label": "Antwort unter fremdem Post", "max_chars": 280, "ideal": [40, 240], "hashtags": [0, 0], "links": "fail", "links_msg": "Links in fremden Antworten wirken wie Spam.", "emoji_max": 1},
+  "mention_reply": {"label": "Antwort unter eigenem Post", "max_chars": 280, "ideal": [10, 240], "hashtags": [0, 0], "emoji_max": 2},
+  "bio": {"label": "Bio", "max_chars": 160, "ideal": [80, 160], "hashtags": [0, 1], "emoji_max": 2},
+  "name": {"label": "Anzeigename", "max_chars": 50, "ideal": [5, 40], "hashtags": [0, 0], "emoji_max": 1},
+  "dm": {"label": "Direktnachricht", "max_chars": 10000, "ideal": [80, 500], "hashtags": [0, 0], "links": "warn", "links_msg": "Kein Link in DM 1.", "emoji_max": 1}
+ },
+ "rules": [
+  {"id": "thread-emoji", "regex": "🧵|👇|a thread|ein thread", "level": "warn", "msg": "Thread-Ankündigung ist verbrauchte Schablone. Der erste Post muss allein tragen.", "fields": ["post", "thread_post", "long_post"]},
+  {"id": "rt-köder", "regex": "\\b(rt|repost|retweet)\\w* (wenn|if)\\b|folg\\w* mir für mehr|follow (me )?for more", "level": "warn", "msg": "Köder senkt die vorhergesagte Qualität und wirkt bedürftig."},
+  {"id": "generische-antwort", "regex": "\\A\\s*(great (point|post)|so true|this[.!]*$|💯|toller punkt|sehr gut gesagt|absolut)", "level": "fail", "msg": "Generische Antwort: Grox bewertet so etwas niedrig (0-3-Skala), wiederholt gilt es als Reply-Spam.", "fields": ["reply"]},
+  {"id": "hashtags-im-text", "regex": "(#\\w+\\s*){2,}", "level": "warn", "msg": "Hashtags bringen auf X kaum etwas und wirken veraltet."}
+ ],
+ "extra_structures": [
+  {"id": "x-thread-ann", "regex": "(?i)🧵|(?:ein|a) thread\\b", "name": "Thread-Ankündigung", "fix": "Ersten Post als eigenständige Aussage schreiben, Thread-Hinweis weglassen.", "lang": "any"},
+  {"id": "x-generic-reply", "regex": "(?i)^\\s*(?:great point|so true|toller punkt|100\\s?%|💯)", "name": "Generische Antwort", "fix": "Eine konkrete Ergänzung, Zahl oder Gegenfrage.", "lang": "any"}
+ ]
+}

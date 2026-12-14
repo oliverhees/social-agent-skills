@@ -1,0 +1,255 @@
+{
+ "version": "1.0-de",
+ "note": "22 Reel-Hooks für Instagram 2026. Ein Reel-Hook hat drei Spuren, die in Sekunde 0-2 GLEICHZEITIG laufen: was du sagst, was als Text eingeblendet ist, und was im ersten Bild passiert. Alle drei sagen dasselbe Versprechen, mit anderen Worten.",
+ "rules": [
+  "Hook in Sprache, Overlay und Bild gleichzeitig. Ton aus? Das Overlay trägt allein.",
+  "Erstes Bild hat Bewegung oder ein Gesicht. Nie ein Logo, nie Schwarz.",
+  "Kein 'Hey Leute', kein Name, keine Begrüßung. Sekunde 0 ist Inhalt.",
+  "Overlay unter 60 Zeichen, in der mittleren Bildzone (nicht unten, da liegt die Caption).",
+  "Jeder Hook braucht einen Send-Grund: Wem schickt man das?"
+ ],
+ "hooks": [
+  {
+   "id": 1,
+   "name": "Ergebnis zuerst",
+   "template": "Zeig das Endergebnis, dann: 'So kommst du hierhin.'",
+   "overlay": "Fertiges Dashboard im Bild",
+   "overlay_example": "Das hier hat mich 0 Euro gekostet.",
+   "first_frame": "Finale Aufnahme, sofort sichtbar",
+   "example": "Das hier hat mich 0 Euro gekostet. So baust du es in 10 Minuten nach.",
+   "best_for": "Tutorials, Tools, Vorher/Nachher.",
+   "trap": "Das Ergebnis ist nicht beeindruckend genug, um ohne Kontext zu wirken."
+  },
+  {
+   "id": 2,
+   "name": "Fehler-Stopp",
+   "template": "'Hör auf, {häufige Praxis} zu machen.'",
+   "overlay": "Hör auf damit",
+   "overlay_example": "Hör auf, X so zu machen",
+   "first_frame": "Du machst den Fehler vor der Kamera",
+   "example": "Hör auf, deine Reels mit 'Hey Leute' zu starten.",
+   "best_for": "Schnelle Korrekturen, hohe Sends ('schick das Max').",
+   "trap": "Fehler, den niemand macht."
+  },
+  {
+   "id": 3,
+   "name": "Zahl im Satz 1",
+   "template": "'{Zahl} {Einheit} {Ergebnis} mit {Mittel}.'",
+   "overlay": "Die Zahl groß",
+   "overlay_example": "3 Kunden in 14 Tagen",
+   "first_frame": "Screenshot der Zahl",
+   "example": "Drei Kunden in 14 Tagen. Ohne einen einzigen Werbe-Euro.",
+   "best_for": "Proof-Reels, Fallstudien.",
+   "trap": "Zahl ohne Beleg im Bild. Zeig den Screenshot."
+  },
+  {
+   "id": 4,
+   "name": "Du-bist-gemeint",
+   "template": "'Wenn du {sehr konkrete Situation}, ist das für dich.'",
+   "overlay": "Für dich, wenn ...",
+   "overlay_example": "Für Selbstständige ohne Team",
+   "first_frame": "Blick direkt in die Kamera, Finger auf Zuschauer",
+   "example": "Wenn du alleine arbeitest und abends noch Angebote schreibst: das ist für dich.",
+   "best_for": "Send-Trigger: Leute schicken es der Person, die gemeint ist.",
+   "trap": "Zu breit. 'Für Unternehmer' meint niemanden."
+  },
+  {
+   "id": 5,
+   "name": "Gegenposition",
+   "template": "'Unpopuläre Meinung: {Position}.'",
+   "overlay": "Unpopuläre Meinung",
+   "overlay_example": "Kein Content-Plan",
+   "first_frame": "Ruhiger Blick, kein Lächeln",
+   "example": "Unpopuläre Meinung: Du brauchst keinen Content-Plan. Du brauchst eine Woche voller Fehler.",
+   "best_for": "Kommentare und Diskussion.",
+   "trap": "Gegen etwas, das niemand glaubt."
+  },
+  {
+   "id": 6,
+   "name": "POV",
+   "template": "'POV: {Situation, die die Zielgruppe kennt}.'",
+   "overlay": "POV: ...",
+   "overlay_example": "POV: Kunde will 'nur kurz' was ändern",
+   "first_frame": "Gespielte Szene, erste Sekunde Reaktion",
+   "example": "POV: Der Kunde sagt 'nur eine Kleinigkeit' um 17:58 am Freitag.",
+   "best_for": "Unterhaltung, Wiedererkennung, Sends.",
+   "trap": "Situation zu allgemein oder schon tot-memiert."
+  },
+  {
+   "id": 7,
+   "name": "Geheimnis-Lücke",
+   "template": "'Das sagt dir niemand über {Thema}.'",
+   "overlay": "Das sagt dir keiner",
+   "overlay_example": "über KI-Tools",
+   "first_frame": "Nah am Gesicht, leiser",
+   "example": "Das sagt dir keiner über ChatGPT-Prompts: Die Länge ist fast egal.",
+   "best_for": "Neugier, Wiedergabezeit.",
+   "trap": "Allgemeinwissen als Geheimnis verkaufen."
+  },
+  {
+   "id": 8,
+   "name": "Vergleich im Bild",
+   "template": "'{A} vs. {B}' mit Split-Screen.",
+   "overlay": "A vs B",
+   "overlay_example": "Mit vs. ohne",
+   "first_frame": "Split-Screen, Unterschied sofort sichtbar",
+   "example": "Links: Prompt ohne Kontext. Rechts: mit. Gleiche Frage.",
+   "best_for": "Visuelle Beweise, Saves.",
+   "trap": "Der Unterschied ist erst nach 5 Sekunden sichtbar."
+  },
+  {
+   "id": 9,
+   "name": "Schritt 1 sofort",
+   "template": "'Schritt 1:' ohne Einleitung.",
+   "overlay": "Schritt 1",
+   "overlay_example": "In 3 Schritten",
+   "first_frame": "Hände/Bildschirm, sofort in Aktion",
+   "example": "Schritt eins: Öffne die Einstellungen und schalte das hier aus.",
+   "best_for": "Anleitungen mit hoher Abschlussquote.",
+   "trap": "Mehr als 5 Schritte in einem Reel."
+  },
+  {
+   "id": 10,
+   "name": "Reaktion auf Kommentar",
+   "template": "Kommentar als Overlay einblenden, darauf antworten.",
+   "overlay": "Kommentar-Sticker",
+   "overlay_example": "Antwort an @...",
+   "first_frame": "Kommentar-Bubble, dann du",
+   "example": "Jemand hat gefragt, ob das auch ohne Technik geht. Ja. Pass auf.",
+   "best_for": "Bindung, Serie aus Community-Fragen.",
+   "trap": "Eine Frage, die nur einen interessiert."
+  },
+  {
+   "id": 11,
+   "name": "Geständnis",
+   "template": "'Ich habe {Zeit} lang {Fehler} gemacht.'",
+   "overlay": "Mein teuerster Fehler",
+   "overlay_example": "2 Jahre falsch gemacht",
+   "first_frame": "Ehrlicher Blick, kein Schnitt",
+   "example": "Ich habe zwei Jahre lang meine Preise falsch kalkuliert. Das hat 30.000 Euro gekostet.",
+   "best_for": "Vertrauen, Kommentare.",
+   "trap": "Fake-Demut."
+  },
+  {
+   "id": 12,
+   "name": "Mythos",
+   "template": "'{Verbreitete Annahme}? Stimmt nicht.'",
+   "overlay": "Mythos",
+   "overlay_example": "Mehr posten = mehr Reichweite",
+   "first_frame": "Schild/Text mit 'Mythos'-Stempel",
+   "example": "Mehr posten bringt mehr Reichweite? Stimmt nicht. Das hier tut es.",
+   "best_for": "Aufklärung, Saves.",
+   "trap": "Den Beleg schuldig bleiben."
+  },
+  {
+   "id": 13,
+   "name": "Vorher/Nachher",
+   "template": "Vorher-Bild, harter Schnitt, Nachher-Bild.",
+   "overlay": "Vorher → Nachher",
+   "overlay_example": "in 30 Tagen",
+   "first_frame": "Harter Schnitt auf Beat",
+   "example": "Mein Profil vor 30 Tagen. Und heute.",
+   "best_for": "Transformation, Beweis.",
+   "trap": "Vorher und Nachher sehen fast gleich aus."
+  },
+  {
+   "id": 14,
+   "name": "Liste mit Zahl",
+   "template": "'{N} {Dinge}, die {Ergebnis}.' (N ≤ 5)",
+   "overlay": "3 Tools, die ...",
+   "overlay_example": "3 KI-Tools",
+   "first_frame": "Schnelle Schnitte, Nummer im Overlay",
+   "example": "Drei KI-Tools, die mir jeden Tag eine Stunde sparen. Nummer drei kennt kaum jemand.",
+   "best_for": "Saves und Sends.",
+   "trap": "N über 5 im Reel. Dann lieber Karussell."
+  },
+  {
+   "id": 15,
+   "name": "Szene mit Satz",
+   "template": "Wörtliche Rede als erster Ton.",
+   "overlay": "\"{Zitat}\"",
+   "overlay_example": "\"Das kann doch jeder.\"",
+   "first_frame": "Szene, Gesprächspartner angedeutet",
+   "example": "\"Das kann doch jeder.\" Hat mein Kunde gesagt. Dann hat er es selbst probiert.",
+   "best_for": "Storytelling.",
+   "trap": "Zitat ohne Fallhöhe."
+  },
+  {
+   "id": 16,
+   "name": "Unterbrechung",
+   "template": "Unerwartetes Bild oder Geräusch in Sekunde 0.",
+   "overlay": "—",
+   "overlay_example": "—",
+   "first_frame": "Etwas fällt, knallt, dreht sich",
+   "example": "(Laptop wird zugeklappt) Das reicht. Mehr brauchst du nicht.",
+   "best_for": "Feed-Stopper.",
+   "trap": "Effekt ohne Zusammenhang zum Inhalt."
+  },
+  {
+   "id": 17,
+   "name": "Frage mit Gabel",
+   "template": "'Würdest du {A} oder {B}?' plus Auflösung.",
+   "overlay": "A oder B?",
+   "overlay_example": "Festpreis oder Stunde?",
+   "first_frame": "Zwei Optionen im Bild",
+   "example": "Festpreis oder Stundensatz? Ich hab beides getestet. Eins hat 40 % mehr gebracht.",
+   "best_for": "Kommentare (Leute wählen).",
+   "trap": "Keine echte Auflösung."
+  },
+  {
+   "id": 18,
+   "name": "Kontraintuitiver Trick",
+   "template": "'Mach {das Gegenteil des Üblichen}.'",
+   "overlay": "Mach das Gegenteil",
+   "overlay_example": "Weniger posten",
+   "first_frame": "Ruhige Kamera, eine Aussage",
+   "example": "Poste weniger. Ernsthaft. Hier ist der Grund.",
+   "best_for": "Neugier, Kommentare.",
+   "trap": "Trick ohne Mechanik."
+  },
+  {
+   "id": 19,
+   "name": "Werkzeug im Einsatz",
+   "template": "Bildschirm-Aufnahme, Ergebnis in 3 Sekunden.",
+   "overlay": "So geht's",
+   "overlay_example": "in 10 Sekunden",
+   "first_frame": "Screen-Record mit Zoom auf den Klick",
+   "example": "Ein Klick, und die ganze Tabelle ist sortiert.",
+   "best_for": "Tool-Content mit Saves.",
+   "trap": "Zu kleine Schrift auf dem Handy."
+  },
+  {
+   "id": 20,
+   "name": "Selbstironie",
+   "template": "Du spielst dein früheres Ich.",
+   "overlay": "Ich vor 2 Jahren",
+   "overlay_example": "—",
+   "first_frame": "Zwei Rollen, harter Schnitt",
+   "example": "Ich vor zwei Jahren, wenn ein Kunde 'kurz telefonieren' wollte.",
+   "best_for": "Sympathie, Sends.",
+   "trap": "Zu lang gespielt, Pointe zu spät."
+  },
+  {
+   "id": 21,
+   "name": "Ansage an Zielgruppe",
+   "template": "'Selbstständige, hört kurz zu.'",
+   "overlay": "{Zielgruppe}:",
+   "overlay_example": "Coaches, kurz zuhören",
+   "first_frame": "Direkt, nah, Handbewegung",
+   "example": "Coaches, eine Minute: Euer Erstgespräch ist zu lang.",
+   "best_for": "Zielgruppen-Filter, Sends innerhalb der Gruppe.",
+   "trap": "Gruppe zu groß."
+  },
+  {
+   "id": 22,
+   "name": "Behind the Scenes",
+   "template": "Ungeschönter Arbeitsalltag mit einer Lehre.",
+   "overlay": "Wie es wirklich aussieht",
+   "overlay_example": "Mein Montag",
+   "first_frame": "Handkamera, echt",
+   "example": "So sieht mein Montag wirklich aus, und das eine, was ich nie weglasse.",
+   "best_for": "Nähe, Story-Teilungen.",
+   "trap": "Alltag ohne Lehre oder Pointe."
+  }
+ ]
+}

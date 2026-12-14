@@ -1,0 +1,193 @@
+{
+ "version": "1.0-de",
+ "note": "20 Titel- und Overlay-Formeln für Pinterest 2026. Pinterest ist Suche: Der Titel muss den Suchbegriff VORN tragen und zugleich in der Ergebnis-Wand zum Klick verleiten. Das Overlay (Text im Bild) ist die Kurzform.",
+ "rules": [
+  "Suchbegriff in den ersten 40 Zeichen des Titels.",
+  "Overlay ist kürzer als der Titel, nicht identisch.",
+  "Zahl, Zeit, Budget oder Zielgruppe machen aus einem Begriff einen Long-Tail.",
+  "Keine Clickbait-Titel ohne Suchbegriff.",
+  "Jährliche Begriffe (2026) nur, wenn der Inhalt jährlich aktualisiert wird."
+ ],
+ "formulas": [
+  {
+   "id": 1,
+   "name": "Zahl + Ideen",
+   "title_template": "{N} {Begriff} Ideen für {Anlass/Zielgruppe}",
+   "example": "23 Ideen für ein kleines Homeoffice im Schlafzimmer",
+   "overlay_example": "17 Homeoffice-Ideen",
+   "best_for": "Einrichtung, Inspiration",
+   "trap": "N größer als der Inhalt hält"
+  },
+  {
+   "id": 2,
+   "name": "Anleitung",
+   "title_template": "{Ergebnis} in {Zeit}: Schritt-für-Schritt-Anleitung",
+   "example": "Angebot schreiben in 10 Minuten: Schritt-für-Schritt-Anleitung",
+   "overlay_example": "Angebot in 10 Min",
+   "best_for": "Business, DIY",
+   "trap": "Zeit unrealistisch"
+  },
+  {
+   "id": 3,
+   "name": "Vorlage",
+   "title_template": "{Dokument} Vorlage kostenlos ({Format})",
+   "example": "Rechnungsvorlage kostenlos für Kleinunternehmer (Excel & PDF)",
+   "overlay_example": "Gratis-Vorlage",
+   "best_for": "Downloads, Leads",
+   "trap": "Vorlage hinter Paywall"
+  },
+  {
+   "id": 4,
+   "name": "Für Zielgruppe",
+   "title_template": "{Begriff} für {sehr konkrete Zielgruppe}",
+   "example": "Buchhaltung für Fotografen: einfache Monatsroutine",
+   "overlay_example": "Für Fotografen",
+   "best_for": "Long-Tail",
+   "trap": "Zielgruppe zu breit"
+  },
+  {
+   "id": 5,
+   "name": "Fehler",
+   "title_template": "{N} Fehler bei {Thema}, die {Folge}",
+   "example": "5 Fehler beim Wandstreichen, die man jahrelang sieht",
+   "overlay_example": "5 Fehler",
+   "best_for": "Saves",
+   "trap": "Fehler ohne Lösung"
+  },
+  {
+   "id": 6,
+   "name": "Vorher/Nachher",
+   "title_template": "{Thema} vorher nachher: {Hebel}",
+   "example": "Balkon vorher nachher: Umgestaltung für unter 200 Euro",
+   "overlay_example": "Vorher/Nachher",
+   "best_for": "Einrichtung, Garten",
+   "trap": "Bilder nicht echt"
+  },
+  {
+   "id": 7,
+   "name": "Checkliste",
+   "title_template": "{Anlass} Checkliste ({Umfang})",
+   "example": "Umzug Checkliste: 8 Wochen Plan zum Ausdrucken",
+   "overlay_example": "Checkliste",
+   "best_for": "Planung, Saves",
+   "trap": "Unvollständig"
+  },
+  {
+   "id": 8,
+   "name": "Rezept-Stil",
+   "title_template": "{Gericht} {Eigenschaft} ({Zeit}, {Merkmal})",
+   "example": "Linsencurry vegan schnell (20 Minuten, ein Topf)",
+   "overlay_example": "20-Min-Curry",
+   "best_for": "Food",
+   "trap": "Eigenschaft unbelegt"
+  },
+  {
+   "id": 9,
+   "name": "Saison",
+   "title_template": "{Saison/Anlass} {Begriff} Ideen {Jahr}",
+   "example": "Adventskalender Ideen für Erwachsene 2026",
+   "overlay_example": "Advent 2026",
+   "best_for": "Saison 45-90 Tage vorher",
+   "trap": "Zu spät veröffentlicht"
+  },
+  {
+   "id": 10,
+   "name": "Budget",
+   "title_template": "{Thema} mit kleinem Budget: {N} Ideen",
+   "example": "Hochzeitsdeko mit kleinem Budget: 15 Ideen unter 50 Euro",
+   "overlay_example": "Unter 50 €",
+   "best_for": "Spar-Suchen",
+   "trap": "Budget nicht eingehalten"
+  },
+  {
+   "id": 11,
+   "name": "Vergleich",
+   "title_template": "{A} oder {B}: was ist besser für {Zweck}",
+   "example": "Notion oder Trello: was ist besser für Selbstständige",
+   "overlay_example": "A vs B",
+   "best_for": "Entscheidungen",
+   "trap": "Keine Empfehlung"
+  },
+  {
+   "id": 12,
+   "name": "Wie man",
+   "title_template": "Wie man {Ergebnis} (ohne {Hürde})",
+   "example": "Wie man Pinterest-Traffic bekommt (ohne Werbebudget)",
+   "overlay_example": "Ohne Budget",
+   "best_for": "Anleitungen",
+   "trap": "Hürde nicht gelöst"
+  },
+  {
+   "id": 13,
+   "name": "Guide",
+   "title_template": "{Thema} Guide für Anfänger",
+   "example": "Sauerteig Guide für Anfänger: alles auf einer Seite",
+   "overlay_example": "Anfänger-Guide",
+   "best_for": "Einstiegs-Suchen",
+   "trap": "Zu oberflächlich"
+  },
+  {
+   "id": 14,
+   "name": "Ideen-Board",
+   "title_template": "{Stil} {Raum/Objekt} Inspiration",
+   "example": "Japandi Wohnzimmer Inspiration mit hellem Holz",
+   "overlay_example": "Japandi",
+   "best_for": "Mood-Suchen",
+   "trap": "Stil-Wort falsch"
+  },
+  {
+   "id": 15,
+   "name": "Planer",
+   "title_template": "{Zweck} Planer zum Ausdrucken",
+   "example": "Wochenplaner zum Ausdrucken für Selbstständige",
+   "overlay_example": "Planer gratis",
+   "best_for": "Printables",
+   "trap": "Nicht druckbar"
+  },
+  {
+   "id": 16,
+   "name": "Statistik/Wissen",
+   "title_template": "{Thema}: {überraschende Erkenntnis}",
+   "example": "Zimmerpflanzen fürs Büro: diese 6 vertragen wenig Licht",
+   "overlay_example": "6 Pflanzen, wenig Licht",
+   "best_for": "Wissen, Saves",
+   "trap": "Ohne Quelle"
+  },
+  {
+   "id": 17,
+   "name": "Outfit/Produkt",
+   "title_template": "{Produkt/Look} kombinieren: {N} Varianten",
+   "example": "Weiße Sneaker kombinieren: 9 Outfits fürs Büro",
+   "overlay_example": "9 Outfits",
+   "best_for": "Mode, Produkt",
+   "trap": "KI-Bilder in Mode-Kategorie"
+  },
+  {
+   "id": 18,
+   "name": "Problem gelöst",
+   "title_template": "{Problem}? So {Lösung}",
+   "example": "Schimmel im Bad? So wirst du ihn dauerhaft los",
+   "overlay_example": "Schimmel weg",
+   "best_for": "Hilfe-Suchen",
+   "trap": "Lösung unvollständig"
+  },
+  {
+   "id": 19,
+   "name": "Schnell",
+   "title_template": "{Ergebnis} in {kurze Zeit}",
+   "example": "Schreibtisch aufräumen in 15 Minuten: die 3-Kisten-Methode",
+   "overlay_example": "15 Minuten",
+   "best_for": "Quick Wins",
+   "trap": "Zeit gelogen"
+  },
+  {
+   "id": 20,
+   "name": "Ultimativ-Liste",
+   "title_template": "Die besten {Dinge} für {Zweck} ({Jahr})",
+   "example": "Die besten kostenlosen KI-Tools für Selbstständige (2026)",
+   "overlay_example": "Beste KI-Tools 2026",
+   "best_for": "Ressourcen, Traffic",
+   "trap": "Veraltet, nie aktualisiert"
+  }
+ ]
+}

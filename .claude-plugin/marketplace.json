@@ -1,0 +1,53 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "social-agent-skills",
+  "description": "Seven social media specialist skill packs for Claude",
+  "owner": {
+    "name": "Oliver Hees aka Aiianer",
+    "url": "https://aiianer.de"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-agent-de-free",
+      "description": "Free edition: LinkedIn post/script writer, comment writer, German+English humanizer, algorithm teaser.",
+      "source": "./packs/linkedin",
+      "category": "productivity"
+    },
+    {
+      "name": "instagram-agent-free",
+      "description": "Free edition: Instagram post/script writer, comment writer, German+English humanizer, algorithm teaser.",
+      "source": "./packs/instagram",
+      "category": "productivity"
+    },
+    {
+      "name": "tiktok-agent-free",
+      "description": "Free edition: TikTok post/script writer, comment writer, German+English humanizer, algorithm teaser.",
+      "source": "./packs/tiktok",
+      "category": "productivity"
+    },
+    {
+      "name": "youtube-shorts-agent-free",
+      "description": "Free edition: YouTube Shorts post/script writer, comment writer, German+English humanizer, algorithm teaser.",
+      "source": "./packs/youtube-shorts",
+      "category": "productivity"
+    },
+    {
+      "name": "facebook-agent-free",
+      "description": "Free edition: Facebook post/script writer, comment writer, German+English humanizer, algorithm teaser.",
+      "source": "./packs/facebook",
+      "category": "productivity"
+    },
+    {
+      "name": "pinterest-agent-free",
+      "description": "Free edition: Pinterest post/script writer, comment writer, German+English humanizer, algorithm teaser.",
+      "source": "./packs/pinterest",
+      "category": "productivity"
+    },
+    {
+      "name": "x-agent-free",
+      "description": "Free edition: X post/script writer, comment writer, German+English humanizer, algorithm teaser.",
+      "source": "./packs/x",
+      "category": "productivity"
+    }
+  ]
+}

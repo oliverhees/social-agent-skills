@@ -1,0 +1,233 @@
+{
+ "platform": "LinkedIn",
+ "default_field": "post",
+ "count_mode": "chars",
+ "hashtag_hard_max": 30,
+ "fields": {
+  "post": {
+   "label": "Text-Post",
+   "max_chars": 3000,
+   "ideal": [
+    900,
+    1600
+   ],
+   "min_chars": 400,
+   "hook_max": 140,
+   "hashtags": [
+    0,
+    2
+   ],
+   "links": "warn",
+   "links_msg": "Link-Karte halbiert die Reichweite (Median 414 vs 795). Link raus oder in den ersten Kommentar und den Verlust bewusst akzeptieren.",
+   "emoji_max": 3,
+   "max_line_len": 300
+  },
+  "carousel_text": {
+   "label": "Begleittext über dem Karussell",
+   "max_chars": 3000,
+   "ideal": [
+    150,
+    700
+   ],
+   "hook_max": 140,
+   "hashtags": [
+    0,
+    2
+   ],
+   "links": "warn",
+   "links_msg": "Kein Link über dem Dokument.",
+   "emoji_max": 2
+  },
+  "slide": {
+   "label": "Text einer Karussell-Folie",
+   "max_chars": 220,
+   "ideal": [
+    20,
+    180
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 1
+  },
+  "comment": {
+   "label": "Kommentar bei anderen",
+   "max_chars": 1250,
+   "ideal": [
+    80,
+    450
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "links": "warn",
+   "links_msg": "Links in fremden Kommentaren wirken wie Werbung.",
+   "emoji_max": 1
+  },
+  "reply": {
+   "label": "Antwort unter eigenem Post",
+   "max_chars": 1250,
+   "ideal": [
+    20,
+    400
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "links": "warn",
+   "links_msg": "Nur auf ausdrückliche Bitte verlinken.",
+   "emoji_max": 1
+  },
+  "headline": {
+   "label": "Profil-Headline",
+   "max_chars": 220,
+   "ideal": [
+    90,
+    220
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 1
+  },
+  "about": {
+   "label": "Info-Bereich",
+   "max_chars": 2600,
+   "ideal": [
+    700,
+    1400
+   ],
+   "hook_max": 200,
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 3
+  },
+  "invite": {
+   "label": "Vernetzungsnotiz",
+   "max_chars": 200,
+   "ideal": [
+    80,
+    200
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "links": "fail",
+   "links_msg": "Kein Link in der Einladung.",
+   "emoji_max": 0
+  },
+  "dm": {
+   "label": "Direktnachricht",
+   "max_chars": 8000,
+   "ideal": [
+    120,
+    500
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "links": "warn",
+   "links_msg": "Kein Kalender-Link in Nachricht 1.",
+   "emoji_max": 1
+  }
+ },
+ "rules": [
+  {
+   "id": "keyword-köder",
+   "regex": "(?i:kommentier\\w*|comment|schreib\\w*)\\s+(?:mir\\s+)?(?:mit\\s+)?[\"„'“]?[A-ZÄÖÜ0-9]{2,}\\b",
+   "level": "warn",
+   "msg": "\"Kommentiere KEYWORD\" fiel am 27.07.2026 von +10 % auf -47 % unter den Autor-Schnitt.",
+   "fields": [
+    "post",
+    "carousel_text"
+   ],
+   "case": true
+  },
+  {
+   "id": "repost-aufruf",
+   "regex": "♻️|repost(e|en)?\\b|teil(e|t) (diesen|den) (post|beitrag)",
+   "level": "warn",
+   "msg": "Teil-Aufrufe sind Engagement-Köder und wirken bedürftig."
+  },
+  {
+   "id": "folge-köder",
+   "regex": "folg(e|t) mir für mehr|follow (me )?for more|🔔",
+   "level": "warn",
+   "msg": "Follow-Bitte am Ende kostet Glaubwürdigkeit, nicht Reichweite gewinnt sie."
+  },
+  {
+   "id": "frage-hook",
+   "regex": "\\A[^\\n]{0,140}\\?",
+   "level": "warn",
+   "msg": "Frage in Zeile 1: im Datensatz -34 % Reichweite. Aussage oder Zahl zuerst.",
+   "fields": [
+    "post",
+    "carousel_text"
+   ]
+  },
+  {
+   "id": "pod-bitte",
+   "regex": "(bitte|please) (liken|like|kommentieren|comment)|pod\\b",
+   "level": "warn",
+   "msg": "Pods bringen nachweislich nichts (-6 %) und verwässern die Zielgruppe."
+  },
+  {
+   "id": "kalender-link",
+   "regex": "calendly|cal\\.com|termin buchen|book a call",
+   "level": "warn",
+   "msg": "Kalender-Link wirkt wie Trichter.",
+   "fields": [
+    "dm",
+    "invite",
+    "comment"
+   ]
+  },
+  {
+   "id": "großartiger-beitrag",
+   "regex": "\\A\\s*(toller|super|großartiger|starker|great) (beitrag|post)|\\A\\s*(love this|so true|danke fürs teilen)",
+   "level": "fail",
+   "msg": "Unsichtbarer Kommentar-Einstieg.",
+   "fields": [
+    "comment"
+   ]
+  }
+ ],
+ "extra_structures": [
+  {
+   "id": "li-keyword-bait",
+   "regex": "(?i:kommentier\\w*)\\s+(?:mit\\s+)?[\"„']?[A-ZÄÖÜ0-9]{2,}\\b",
+   "name": "\"Kommentiere KEYWORD\"-Köder",
+   "fix": "Seit Juli 2026 ein Reichweiten-Killer. Ressource in Profil/Featured legen oder per DM anbieten, wenn jemand fragt.",
+   "lang": "de"
+  },
+  {
+   "id": "li-keyword-bait-en",
+   "regex": "(?i:comment)\\s+[\"']?[A-Z0-9]{2,}\\b",
+   "name": "\"Comment KEYWORD\" bait",
+   "fix": "Lost 47% reach since July 2026. Offer it when someone asks.",
+   "lang": "en"
+  },
+  {
+   "id": "li-arrow-list",
+   "regex": "(?m)(^\\s*(?:👉|➡️|✅|🔹|▶️).+\\n){3,}",
+   "name": "Emoji-Pfeil-Liste (3+)",
+   "fix": "Normale Bindestriche oder Fließtext. Pfeil-Listen sind LinkedIn-Schablone.",
+   "lang": "any"
+  },
+  {
+   "id": "li-repost",
+   "regex": "♻️",
+   "name": "♻️-Repost-Aufruf",
+   "fix": "Streichen.",
+   "lang": "any"
+  }
+ ]
+}

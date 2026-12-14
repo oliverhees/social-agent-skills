@@ -1,0 +1,189 @@
+{
+ "version": "1.0-de",
+ "note": "22 Hook-Formeln für X 2026. Phoenix sagt voraus, ob jemand antwortet, teilt, zitiert oder bookmarkt, und ob jemand stummschaltet oder blockt. Gute X-Posts laden zu Antworten ein, ohne Rage-Bait zu sein.",
+ "rules": [
+  "Der erste Satz trägt allein. Kein 'Ein Thread 🧵'.",
+  "Kein Link im Hauptpost.",
+  "0-1 Hashtag.",
+  "Eine konkrete Gabelung oder Zahl erzeugt Antworten.",
+  "Provokation, die Mutes und Blocks auslöst, kostet mehr, als die Antworten bringen."
+ ],
+ "hooks": [
+  {
+   "id": 1,
+   "name": "Klare Behauptung",
+   "template": "{Position in einem Satz}. {Ein Satz Begründung}.",
+   "example": "Die meisten Websites von Selbstständigen sind zu lang. Kunden wollen Preis, Beleg, Kontakt.",
+   "best_for": "Antworten (Zustimmung + Widerspruch)",
+   "trap": "Behauptung, die niemand bestreitet"
+  },
+  {
+   "id": 2,
+   "name": "Zahl + Ergebnis",
+   "template": "{Zahl} {Einheit}. {Was passiert ist}.",
+   "example": "37 Angebote verschickt, 11 Aufträge. Der Unterschied war die Betreffzeile.",
+   "best_for": "Neugier, Bookmarks",
+   "trap": "Zahl ohne Kontext"
+  },
+  {
+   "id": 3,
+   "name": "Gabelung",
+   "template": "{Option A} oder {Option B}? Ich {deine Wahl}, weil {Grund}.",
+   "example": "Festpreis oder Stundensatz? Ich nehme Festpreis, weil Kunden Sicherheit kaufen.",
+   "best_for": "Antworten mit eigener Wahl",
+   "trap": "Keine eigene Position"
+  },
+  {
+   "id": 4,
+   "name": "Fehler mit Preis",
+   "template": "{Fehler} hat mich {Preis} gekostet.",
+   "example": "Ein fehlender Satz im Vertrag hat mich 4.000 Euro gekostet.",
+   "best_for": "Vertrauen, Antworten mit eigenen Fehlern",
+   "trap": "Unechte Demut"
+  },
+  {
+   "id": 5,
+   "name": "Gelernt in Zeit",
+   "template": "{Zeit} {Tätigkeit}. {Eine nicht offensichtliche Lehre}.",
+   "example": "10 Jahre Kundenprojekte. Die beste Frage im Erstgespräch: 'Was passiert, wenn Sie nichts tun?'",
+   "best_for": "Bookmarks, Zitate",
+   "trap": "Banale Lehre"
+  },
+  {
+   "id": 6,
+   "name": "Liste kurz",
+   "template": "{N} {Dinge}, die {Ergebnis}:\n\n1. ...\n2. ...\n3. ...",
+   "example": "3 Mails, die ich jede Woche wiederverwende:\n\n1. ...",
+   "best_for": "Bookmarks",
+   "trap": "N über 7 im Einzelpost"
+  },
+  {
+   "id": 7,
+   "name": "Gegen den Strom",
+   "template": "Alle sagen {Rat}. Ich mache {Gegenteil}.",
+   "example": "Alle sagen: jeden Tag posten. Ich poste 3x die Woche und antworte dafür jeden Tag.",
+   "best_for": "Debatte",
+   "trap": "Kontra ohne Erfahrung"
+  },
+  {
+   "id": 8,
+   "name": "Beobachtung",
+   "template": "Mir ist aufgefallen: {konkretes Muster}.",
+   "example": "Mir ist aufgefallen: Die Kunden, die am meisten verhandeln, zahlen am spätesten.",
+   "best_for": "Antworten ('bei mir auch')",
+   "trap": "Zu vage"
+  },
+  {
+   "id": 9,
+   "name": "Mini-Story",
+   "template": "{Szene in einem Satz}. {Wendung}. {Lehre}.",
+   "example": "Kunde ruft Freitag 17 Uhr an, will alles bis Montag. Ich sag Nein. Er bucht trotzdem, zum doppelten Preis.",
+   "best_for": "Engagement, Bookmarks",
+   "trap": "Erfunden oder ohne Wendung"
+  },
+  {
+   "id": 10,
+   "name": "Frage aus Praxis",
+   "template": "{Konkrete Situation}. Wie macht ihr das?",
+   "example": "Kunde zahlt seit 45 Tagen nicht, ist aber nett und regelmäßig. Mahnung oder Anruf? Wie macht ihr das?",
+   "best_for": "Antworten",
+   "trap": "Frage ohne eigenen Kontext"
+  },
+  {
+   "id": 11,
+   "name": "Vorher/Nachher",
+   "template": "Früher: {X}. Heute: {Y}. Der Hebel: {Z}.",
+   "example": "Früher: 3 Stunden pro Angebot. Heute: 20 Minuten. Der Hebel: eine Vorlage mit 5 Pflichtfeldern.",
+   "best_for": "Bookmarks",
+   "trap": "Mehrere Hebel"
+  },
+  {
+   "id": 12,
+   "name": "Werkzeug",
+   "template": "Das {Tool/Prompt/Vorlage}, das {Ergebnis}: {zeigen}.",
+   "example": "Der Prompt, mit dem ich jede Kundenmail kürze: 'Schreib das in 3 Sätzen, ohne Floskeln, mit einer Frage am Ende.'",
+   "best_for": "Bookmarks, Teilen",
+   "trap": "Zu allgemein"
+  },
+  {
+   "id": 13,
+   "name": "Unpopulär",
+   "template": "Unpopuläre Meinung: {Position}.",
+   "example": "Unpopuläre Meinung: Newsletter sind für die meisten Selbstständigen Zeitverschwendung.",
+   "best_for": "Debatte",
+   "trap": "Rage-Bait (Mutes/Blocks ziehen ab)"
+  },
+  {
+   "id": 14,
+   "name": "Definition",
+   "template": "{Begriff} heißt nicht {verbreitete Annahme}. Es heißt {deine Sicht}.",
+   "example": "Positionierung heißt nicht, eine Nische zu wählen. Es heißt, Nein zu sagen.",
+   "best_for": "Zitate",
+   "trap": "Wortspiel ohne Substanz"
+  },
+  {
+   "id": 15,
+   "name": "Prognose",
+   "template": "In {Zeitraum} wird {konkrete Prognose}. Hier ist warum:",
+   "example": "In 2 Jahren schreibt niemand mehr Angebote von Hand. Drei Gründe:",
+   "best_for": "Debatte, Thread-Einstieg",
+   "trap": "Unbelegbar vage"
+  },
+  {
+   "id": 16,
+   "name": "Ehrliche Zahl",
+   "template": "{Kennzahl} diesen Monat: {Zahl}. {Was du daraus machst}.",
+   "example": "Umsatz November: 8.400 Euro, Ziel waren 10.000. Was ich im Dezember ändere:",
+   "best_for": "Vertrauen, Build in Public",
+   "trap": "Nur Angeberei"
+  },
+  {
+   "id": 17,
+   "name": "Zitat + Widerspruch",
+   "template": "Zitat-Post: {eigene Ergänzung oder Gegenposition}.",
+   "example": "(Zitat) Stimmt für Agenturen. Für Solo-Selbstständige gilt das Gegenteil, weil ...",
+   "best_for": "Reichweite in fremdes Publikum",
+   "trap": "Nur 'Das!'"
+  },
+  {
+   "id": 18,
+   "name": "Checkliste",
+   "template": "Bevor du {Handlung}, prüf:\n- ...\n- ...",
+   "example": "Bevor du ein Angebot schickst, prüf: Preis klar? Frist? Nächster Schritt?",
+   "best_for": "Bookmarks",
+   "trap": "Zu lang für einen Post"
+  },
+  {
+   "id": 19,
+   "name": "Rechenweg",
+   "template": "{Behauptung}. Die Rechnung: {kurze Rechnung}.",
+   "example": "Ein 50-Euro-Tool lohnt sich ab 1 gesparten Stunde pro Monat. Rechnung: Stundensatz 80 Euro.",
+   "best_for": "Bookmarks, Zitate",
+   "trap": "Falsch gerechnet"
+  },
+  {
+   "id": 20,
+   "name": "Bild-Beweis",
+   "template": "{Ein Satz} + Screenshot/Foto.",
+   "example": "So sieht mein Kalender aus, seit ich Montage blocke. (Screenshot)",
+   "best_for": "Neugier, Bild-Klick",
+   "trap": "Bild sagt nichts"
+  },
+  {
+   "id": 21,
+   "name": "Video-Hook",
+   "template": "{Ein Satz Versprechen} + natives Video.",
+   "example": "In 40 Sekunden: wie ich jede Rechnung automatisch verschicke. (Video)",
+   "best_for": "Video-Verteilung",
+   "trap": "Video als YouTube-Link statt nativ"
+  },
+  {
+   "id": 22,
+   "name": "Antwort-Einladung",
+   "template": "{Kontroverse, aber faire Aussage}. Überzeug mich vom Gegenteil.",
+   "example": "Kaltakquise per Mail funktioniert 2026 besser als LinkedIn-DMs. Überzeug mich vom Gegenteil.",
+   "best_for": "Antworten",
+   "trap": "Unfair zugespitzt"
+  }
+ ]
+}

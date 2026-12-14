@@ -1,0 +1,181 @@
+{
+ "version": "2.0-de",
+ "note": "21 Hook-Formeln für LinkedIn 2026. Zeile 1 ist das ganze Spiel: Der Feed kürzt nach etwa 140 Zeichen mobil (ca. 210 Desktop). Jede Formel hat Vorlage, Beispiel, Einsatz und die typische Falle. Seit 2026: Aussage oder Zahl schlägt Frage in Zeile 1 (-34 % für Frage-Hooks).",
+ "rules": [
+  "Eine Idee pro Hook. Braucht er ein Komma-Gelenk, sind es zwei Posts.",
+  "Zeile 2 ist kein Hook, sondern die Einlösung von Zeile 1. Nie für Anlauf verschwenden.",
+  "Kein Fragezeichen in Zeile 1. Szenario als Aussage, Frage ans Ende.",
+  "Zahlen schlagen Adjektive. '4.200 Euro' schlägt 'eine Menge Geld'.",
+  "Funktioniert der Hook mit dem Namen einer anderen Person, ist es nicht deiner."
+ ],
+ "hooks": [
+  {
+   "id": 1,
+   "name": "Gegenposition",
+   "template": "Alle sagen {gängiger Rat}. Nach {konkrete Erfahrung} halte ich das für falsch.",
+   "example": "Alle sagen: täglich posten. Ich habe ein Jahr lang 4x pro Woche gepostet und jeden Tages-Poster in meiner Nische überholt.",
+   "best_for": "Eigene Position etablieren. Höchste Kommentar-Quote aller Formeln.",
+   "trap": "Gegen etwas sein, das niemand glaubt. Die Meinung muss wirklich verbreitet sein."
+  },
+  {
+   "id": 2,
+   "name": "Zahlen-Enthüllung",
+   "template": "Ich habe {N} {Tage/Wochen} lang {Sache}. Das ist wirklich passiert.",
+   "example": "400 Kaltnachrichten in 30 Tagen. 11 Antworten. 2 Kunden.",
+   "best_for": "Experimente, Challenges, alles Zählbare.",
+   "trap": "Die Zahl verstecken. Sie gehört in Zeile 1."
+  },
+  {
+   "id": 3,
+   "name": "Fehler-Geständnis",
+   "template": "{Konkreter Preis} hat mich {ein Fehler} gekostet.",
+   "example": "18.000 Euro hat mich ein fehlender Vertrag im März gekostet.",
+   "best_for": "Vertrauen. Posts, in denen du schlecht aussiehst, werden weitergeleitet.",
+   "trap": "Unechte Demut. 'Ich bin zu perfektionistisch' liest sich als Angeberei."
+  },
+  {
+   "id": 4,
+   "name": "Vorher / Nachher",
+   "template": "Vor {Zeit} habe ich {Tief}. Heute {Hoch}. Der Unterschied war {eine Sache}.",
+   "example": "Vor 18 Monaten habe ich Angebote um 2 Uhr nachts geschrieben. Heute dauert eins 6 Minuten. Eine Vorlage hat das gemacht.",
+   "best_for": "Beweis, dass du den Weg gegangen bist, den der Leser gehen will.",
+   "trap": "Drei Hebel nennen. Einer, sonst glaubt es keiner."
+  },
+  {
+   "id": 5,
+   "name": "Listen-Versprechen",
+   "template": "{N} Dinge, die mir vor {Meilenstein} jemand hätte sagen sollen.",
+   "example": "7 Dinge, die mir vor meiner ersten Festanstellung jemand hätte sagen sollen.",
+   "best_for": "Saves. Höchste Speicher-Quote der 21.",
+   "trap": "N über 10. Niemand glaubt dir 15 gute Punkte, und du hast sie nicht."
+  },
+  {
+   "id": 6,
+   "name": "Insider-Wissen",
+   "template": "Nach {N} Jahren {Tätigkeit}: der Teil, der in keiner {Stellenanzeige/Kurs/Pitch} steht.",
+   "example": "Nach 9 Jahren Agentur-Vertrieb: der Teil, der in keiner Stellenanzeige steht.",
+   "best_for": "Fundierte Takes. Funktioniert nur, wenn die Jahre echt sind.",
+   "trap": "Ein Geheimnis versprechen und Allgemeinwissen liefern. Die Kommentare sagen es dir."
+  },
+  {
+   "id": 7,
+   "name": "Ansage",
+   "template": "Wenn du noch {veraltete Praxis}: hör auf.",
+   "example": "Wenn du deine LinkedIn-Posts noch direkt im Eingabefeld schreibst: hör auf.",
+   "best_for": "Kurze Posts mit einer Anweisung. Am schnellsten geschrieben.",
+   "trap": "Etwas anprangern, das keiner macht, oder die eigene Zielgruppe verachten."
+  },
+  {
+   "id": 8,
+   "name": "Szenario mit Gabelung",
+   "template": "{Konkretes Szenario mit echtem Preis}. Ich habe {Entscheidung} gewählt.",
+   "example": "Der beste Kunde will 40 % Rabatt und deutet an, sonst zu gehen. Ich habe Nein gesagt.",
+   "best_for": "Kommentare. Leute diskutieren Entscheidungen, nicht 'Gedanken?'.",
+   "trap": "Als Frage in Zeile 1 formulieren (-34 %). Szenario als Aussage, Entscheidung zeigen, Frage erst am Ende."
+  },
+  {
+   "id": 9,
+   "name": "Szenen-Einstieg",
+   "template": "\"{Ein Satz wörtliche Rede}\"\\n\\n{Wer hat ihn wann gesagt, und warum zählte er}.",
+   "example": "\"Wir gehen mit jemand Günstigerem.\"\\n\\nDie Mail kam an einem Freitag um 17:40.",
+   "best_for": "Geschichten. Zieht in die Szene, bevor das Gehirn 'Werbung' denkt.",
+   "trap": "Ein Zitat, das nichts kostet. Es braucht Fallhöhe."
+  },
+  {
+   "id": 10,
+   "name": "Der Beleg",
+   "template": "{Screenshot oder harte Zahl}. {Ein Satz Kontext}.",
+   "example": "2.140 Euro Umsatz aus einem einzigen Post. Hier ist der Post, und was danach passiert ist.",
+   "best_for": "Proof-Posts. Am besten mit Bild.",
+   "trap": "Angeberei ohne Lehre. Der Leser muss etwas mitnehmen."
+  },
+  {
+   "id": 11,
+   "name": "Mythos-Bruch",
+   "template": "{Gängige Erklärung} ist nicht der Grund, warum {schlechtes Ergebnis} bei dir passiert.",
+   "example": "Der Algorithmus ist nicht der Grund, warum deine Posts keiner liest.",
+   "best_for": "Aufklärung mit Haltung.",
+   "trap": "Den echten Grund nicht liefern. Dann bleibt nur Behauptung."
+  },
+  {
+   "id": 12,
+   "name": "Vergleich",
+   "template": "{Teure Option} vs. {billige Option}. {Überraschendes Urteil}.",
+   "example": "12.000-Euro-Agentur vs. ein Wochenende und eine Vorlage. Das Wochenende hat gewonnen.",
+   "best_for": "Entscheidungshilfe, gut für Saves.",
+   "trap": "Ein unfairer Vergleich. Die teure Option muss eine echte Option sein."
+  },
+  {
+   "id": 13,
+   "name": "Erlaubnis",
+   "template": "Du darfst {etwas, wofür sich der Leser schuldig fühlt}.",
+   "example": "Du darfst Kunden ablehnen, die dich jede Woche um einen Rabatt bitten.",
+   "best_for": "Emotionale Resonanz, Shares mit Text.",
+   "trap": "Erlaubnis ohne Begründung. Sag, warum es okay ist."
+  },
+  {
+   "id": 14,
+   "name": "Musterbruch",
+   "template": "{Ein Wort oder drei Wörter, Punkt.}",
+   "example": "Gekündigt.",
+   "best_for": "Maximale Neugier bei starker Geschichte dahinter.",
+   "trap": "Ohne Payoff in Zeile 2. Der Bruch muss sofort eingelöst werden."
+  },
+  {
+   "id": 15,
+   "name": "Warnung",
+   "template": "{Gängige Praxis} kostet dich still und leise {etwas, das dem Leser wichtig ist}.",
+   "example": "Dein 'Link im ersten Kommentar' kostet dich still und leise die Hälfte deiner Reichweite.",
+   "best_for": "Saves und Shares. Angst vor Verlust zieht.",
+   "trap": "Panikmache ohne Beleg."
+  },
+  {
+   "id": 16,
+   "name": "Gut vs. Großartig",
+   "template": "Gute {Rolle} {machen X}. Großartige {Rolle} {machen Y}.",
+   "example": "Gute Berater beantworten die Frage. Großartige fragen, warum sie gestellt wurde.",
+   "best_for": "Kurze Einsichten, leicht zu teilen.",
+   "trap": "Banalität. Y muss überraschen."
+  },
+  {
+   "id": 17,
+   "name": "Zeitanker",
+   "template": "{Aufgabe} hat mich früher {lange} gekostet. Heute {kurz}.",
+   "example": "Ein Angebot hat mich früher 5 Stunden gekostet. Heute 20 Minuten.",
+   "best_for": "Prozess- und Tool-Posts mit glaubwürdigem Verhältnis.",
+   "trap": "Unglaubwürdiges Verhältnis. 5h auf 20 min ja, 5h auf 5 s nein."
+  },
+  {
+   "id": 18,
+   "name": "Unpopuläre Regel",
+   "template": "Ich {weit akzeptierte Praxis} nicht. Nie. Hier ist warum.",
+   "example": "Ich mache keine kostenlosen Erstgespräche. Nie. Hier ist warum.",
+   "best_for": "Positionierung, die Leute anzieht und andere aussortiert.",
+   "trap": "Eine Regel, die du selbst brichst."
+  },
+  {
+   "id": 19,
+   "name": "Neugier-Lücke",
+   "template": "Das {Superlativ} {Ding}, das ich je {Verb}, hat {offensichtliche Regel} gebrochen.",
+   "example": "Der erfolgreichste Post, den ich je geschrieben habe, hatte keinen einzigen Tipp.",
+   "best_for": "Klicks auf 'mehr anzeigen'.",
+   "trap": "Clickbait ohne Einlösung. Zeile 2 muss liefern."
+  },
+  {
+   "id": 20,
+   "name": "Der Abgang",
+   "template": "Ich habe {wertvolle Sache} {gekündigt/gelöscht/beendet}. {Ergebnis}.",
+   "example": "Ich habe meinen bestzahlenden Kunden gekündigt. Drei Monate später war der Umsatz höher.",
+   "best_for": "Mut-Posts, starke Kommentar-Debatten.",
+   "trap": "Ohne Ergebnis. Der Abgang allein ist Drama, keine Lehre."
+  },
+  {
+   "id": 21,
+   "name": "Direkter Nutzen",
+   "template": "Hier ist exakt {Artefakt}, mit dem ich {konkretes Ergebnis}. Nimm es.",
+   "example": "Hier ist die 4-Zeilen-Mail, mit der ich 3 verlorene Kunden zurückgeholt habe. Nimm sie.",
+   "best_for": "Saves. Das speicherwürdigste Format überhaupt.",
+   "trap": "Das Artefakt hinter eine Kommentar-Bitte sperren. Seit Juli 2026 kostet das 47 %. Im Post verschenken."
+  }
+ ]
+}

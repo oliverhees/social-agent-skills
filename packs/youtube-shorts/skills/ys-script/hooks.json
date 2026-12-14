@@ -1,0 +1,233 @@
+{
+ "version": "1.0-de",
+ "note": "22 Shorts-Hooks 2026. Der Shorts-Feed filtert zuerst nach 'angesehen vs. weggewischt'. Sekunde 0-2 entscheidet: gesprochen, Overlay und Bild sagen gleichzeitig dasselbe Versprechen.",
+ "rules": [
+  "Keine Begrüßung, kein Intro.",
+  "Thema/Nutzen in 2 Sekunden klar.",
+  "Overlay unter 50 Zeichen, mittlere Bildzone.",
+  "Bildwechsel alle 2-4 Sekunden.",
+  "Wenn ein langes Video passt: Related-Video-Link und im Short darauf zeigen."
+ ],
+ "hooks": [
+  {
+   "id": 1,
+   "name": "Ergebnis zuerst",
+   "spoken_template": "Ergebnis zeigen, dann: 'So geht's.'",
+   "overlay": "Ergebnis",
+   "first_frame": "Fertiges Ergebnis groß",
+   "example": "Diese Tabelle hat sich gerade selbst ausgefüllt. So geht's.",
+   "best_for": "Tutorials",
+   "trap": "Ergebnis zu klein im Bild"
+  },
+  {
+   "id": 2,
+   "name": "Suchfrage",
+   "spoken_template": "Suchfrage aussprechen, sofort beantworten.",
+   "overlay": "{Frage}?",
+   "first_frame": "Frage als Text, du",
+   "example": "Wie kündigt man ein Abo bei Amazon? Hier, drei Taps.",
+   "best_for": "Suche, Langläufer",
+   "trap": "Antwort zu spät"
+  },
+  {
+   "id": 3,
+   "name": "Fehler-Stopp",
+   "spoken_template": "'Mach nicht {X}.'",
+   "overlay": "Mach das nicht",
+   "first_frame": "Kopfschütteln",
+   "example": "Kauf keinen teuren Laptop für KI. Das hier reicht.",
+   "best_for": "Shares",
+   "trap": "Fehler ohne Alternative"
+  },
+  {
+   "id": 4,
+   "name": "Zahl",
+   "spoken_template": "'{Zahl} {Ergebnis}.'",
+   "overlay": "{Zahl}",
+   "first_frame": "Zahl als Screenshot",
+   "example": "37 Bewerbungen, eine Antwort. Bis ich das geändert habe.",
+   "best_for": "Proof",
+   "trap": "Zahl ohne Beleg"
+  },
+  {
+   "id": 5,
+   "name": "Wusstest du",
+   "spoken_template": "'{Überraschender Fakt}.' (ohne 'Wusstest du')",
+   "overlay": "Fakt",
+   "first_frame": "Bild zum Fakt",
+   "example": "Dein Handy kann Text aus jedem Foto kopieren. Halt hier gedrückt.",
+   "best_for": "Saves, Rewatch",
+   "trap": "Fakt längst bekannt"
+  },
+  {
+   "id": 6,
+   "name": "Vergleich",
+   "spoken_template": "'{A} vs {B}.'",
+   "overlay": "A vs B",
+   "first_frame": "Split-Screen",
+   "example": "Gratis-Version gegen Pro, gleicher Prompt. Rechts sieht man's sofort.",
+   "best_for": "Entscheidungshilfe",
+   "trap": "Unterschied unsichtbar"
+  },
+  {
+   "id": 7,
+   "name": "Schritt 1",
+   "spoken_template": "'Schritt eins:' sofort.",
+   "overlay": "Schritt 1",
+   "first_frame": "Hände/Screen",
+   "example": "Schritt eins: Einstellungen, ganz unten, Entwickleroptionen.",
+   "best_for": "Abschluss",
+   "trap": "Mehr als 4 Schritte"
+  },
+  {
+   "id": 8,
+   "name": "Mythos",
+   "spoken_template": "'{Annahme}? Stimmt nicht.'",
+   "overlay": "Mythos",
+   "first_frame": "'Falsch'-Stempel",
+   "example": "Akku über Nacht laden macht ihn kaputt? Stimmt so nicht.",
+   "best_for": "Aufklärung",
+   "trap": "Ohne Beleg"
+  },
+  {
+   "id": 9,
+   "name": "Szene",
+   "spoken_template": "Wörtliche Rede in Sekunde 0.",
+   "overlay": "\"{Zitat}\"",
+   "first_frame": "Reaktion",
+   "example": "\"Das kann doch die KI machen.\" Hat mein Chef gesagt.",
+   "best_for": "Story",
+   "trap": "Ohne Fallhöhe"
+  },
+  {
+   "id": 10,
+   "name": "POV",
+   "spoken_template": "'POV: {Lage}'",
+   "overlay": "POV",
+   "first_frame": "Gespielt",
+   "example": "POV: Du erklärst deinen Eltern zum dritten Mal WhatsApp.",
+   "best_for": "Unterhaltung",
+   "trap": "Ausgelutscht"
+  },
+  {
+   "id": 11,
+   "name": "Antwort auf Kommentar",
+   "spoken_template": "Kommentar einblenden, antworten.",
+   "overlay": "Antwort an @...",
+   "first_frame": "Kommentar-Sticker",
+   "example": "@Tom fragt, ob das auch auf dem iPhone geht. Ja, so.",
+   "best_for": "Bindung",
+   "trap": "Frage zu speziell"
+  },
+  {
+   "id": 12,
+   "name": "Ich hab's getestet",
+   "spoken_template": "'Ich hab {X} {Zeit} getestet.'",
+   "overlay": "{Zeit} getestet",
+   "first_frame": "Kalender",
+   "example": "Ich hab eine Woche nur mit Sprachbefehlen gearbeitet.",
+   "best_for": "Neugier",
+   "trap": "Kein Ergebnis"
+  },
+  {
+   "id": 13,
+   "name": "Unterbrechung",
+   "spoken_template": "Unerwartetes Bild/Geräusch.",
+   "overlay": "—",
+   "first_frame": "Etwas passiert",
+   "example": "(Glas fällt) Genau so fühlt sich ein Excel-Fehler an. Fix in 5 Sekunden.",
+   "best_for": "Feed-Stopper",
+   "trap": "Ohne Bezug"
+  },
+  {
+   "id": 14,
+   "name": "Liste kurz",
+   "spoken_template": "'3 {Dinge}'",
+   "overlay": "3 ...",
+   "first_frame": "Nummer im Bild",
+   "example": "Drei Tastenkürzel, die du jeden Tag brauchst.",
+   "best_for": "Saves",
+   "trap": "Mehr als 5"
+  },
+  {
+   "id": 15,
+   "name": "Vorher/Nachher",
+   "spoken_template": "Vorher, Schnitt, Nachher.",
+   "overlay": "Vorher/Nachher",
+   "first_frame": "Jump-Cut",
+   "example": "So sah meine Präsentation aus. Und nach einem Prompt.",
+   "best_for": "Transformation",
+   "trap": "Kaum Unterschied"
+  },
+  {
+   "id": 16,
+   "name": "Ansage an Gruppe",
+   "spoken_template": "'{Zielgruppe}, kurz zuhören.'",
+   "overlay": "{Gruppe}:",
+   "first_frame": "Direkt",
+   "example": "Lehrer, kurz: Diese KI korrigiert keine Klausuren, aber das hier schon.",
+   "best_for": "Shares in Gruppe",
+   "trap": "Zu breit"
+  },
+  {
+   "id": 17,
+   "name": "Brücke zum Long-Form",
+   "spoken_template": "Teil-Antwort, Rest im Related Video.",
+   "overlay": "Ganzes Video ↓",
+   "first_frame": "Zeigen auf Link",
+   "example": "Das ist der erste von vier Schritten. Die anderen drei: Video unten.",
+   "best_for": "Abos, Watchtime",
+   "trap": "Short ohne eigenen Wert"
+  },
+  {
+   "id": 18,
+   "name": "Geständnis",
+   "spoken_template": "'Ich hab {Fehler} gemacht.'",
+   "overlay": "Mein Fehler",
+   "first_frame": "Ehrlich",
+   "example": "Ich hab zwei Jahre lang falsch gespeichert. 40 GB weg.",
+   "best_for": "Vertrauen",
+   "trap": "Fake-Demut"
+  },
+  {
+   "id": 19,
+   "name": "Wette",
+   "spoken_template": "'Ich wette, du {X}.'",
+   "overlay": "Wette?",
+   "first_frame": "Schulterzucken",
+   "example": "Ich wette, du nutzt nur 10 % deiner Tastatur.",
+   "best_for": "Neugier",
+   "trap": "Belehrend"
+  },
+  {
+   "id": 20,
+   "name": "Live-Test",
+   "spoken_template": "'Funktioniert {Behauptung}? Testen wir.'",
+   "overlay": "Test",
+   "first_frame": "Live-Aufbau",
+   "example": "Kann ChatGPT eine Steuererklärung? Testen wir's.",
+   "best_for": "Spannung bis Ende",
+   "trap": "Ergebnis vorher verraten"
+  },
+  {
+   "id": 21,
+   "name": "Kontra",
+   "spoken_template": "'Hör auf mit {verbreitetem Rat}.'",
+   "overlay": "Hör auf",
+   "first_frame": "Ernst",
+   "example": "Hör auf, jede Mail sofort zu beantworten.",
+   "best_for": "Kommentare",
+   "trap": "Keine Begründung"
+  },
+  {
+   "id": 22,
+   "name": "Loop-Satz",
+   "spoken_template": "Erster Satz ist das Ende eines Satzes, der am Schluss beginnt.",
+   "overlay": "—",
+   "first_frame": "Nahtloser Anschluss",
+   "example": "... und deshalb lade ich mein Handy nie über Nacht. (Ende: 'Ich sag dir, warum ...')",
+   "best_for": "Rewatch",
+   "trap": "Loop holpert hörbar"
+  }
+ ]
+}

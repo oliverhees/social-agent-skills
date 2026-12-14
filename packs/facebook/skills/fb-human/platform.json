@@ -1,0 +1,26 @@
+{
+ "platform": "Facebook", "default_field": "post", "count_mode": "chars", "hashtag_hard_max": 30,
+ "fields": {
+  "post": {"label": "Text-/Bild-Post", "max_chars": 63206, "ideal": [150, 900], "hook_max": 125, "hashtags": [0, 2], "links": "warn", "links_msg": "Link-Posts bekommen kaum Reichweite, und viele Seiten haben 2026 nur 2 Link-Posts pro Monat.", "emoji_max": 4},
+  "reel_caption": {"label": "Reel-Beschreibung", "max_chars": 2200, "ideal": [60, 400], "hook_max": 100, "hashtags": [0, 3], "links": "warn", "links_msg": "Kein Link unter dem Reel.", "emoji_max": 3},
+  "script": {"label": "Gesprochenes Reel-Skript", "max_chars": 4000, "ideal": [100, 900], "hook_max": 90, "hashtags": [0, 0], "emoji_max": 0},
+  "group_post": {"label": "Post in der eigenen Gruppe", "max_chars": 63206, "ideal": [150, 1200], "hook_max": 125, "hashtags": [0, 1], "links": "warn", "links_msg": "Auch in Gruppen kosten Links Reichweite.", "emoji_max": 4},
+  "group_rules": {"label": "Gruppenregeln/Beschreibung", "max_chars": 5000, "ideal": [300, 1500], "hashtags": [0, 0], "emoji_max": 6},
+  "comment": {"label": "Kommentar bei anderen", "max_chars": 8000, "ideal": [40, 350], "hashtags": [0, 0], "links": "fail", "links_msg": "Links in fremden Kommentaren und Gruppen = Spam-Meldungen.", "emoji_max": 2},
+  "reply": {"label": "Antwort", "max_chars": 8000, "ideal": [10, 350], "hashtags": [0, 0], "emoji_max": 2},
+  "about": {"label": "Seiten-Intro/Info", "max_chars": 255, "ideal": [80, 255], "hashtags": [0, 0], "emoji_max": 2},
+  "dm": {"label": "Messenger-Nachricht", "max_chars": 2000, "ideal": [30, 500], "hashtags": [0, 0], "emoji_max": 2}
+ },
+ "rules": [
+  {"id": "teil-köder", "regex": "(teil|share)\\w*,? (wenn|if) |bitte teilen|teilt das|share this", "level": "warn", "msg": "Share-Baiting: Meta stuft Engagement-Köder herab."},
+  {"id": "kommentar-köder", "regex": "(kommentier|schreib|comment)\\w* (mit )?[\"„]?(ja|amen|yes|👇)|kommentiere? \\S+ wenn", "level": "warn", "msg": "Comment-Baiting: Meta stuft Engagement-Köder herab."},
+  {"id": "reaktions-köder", "regex": "(like|herz|❤️|👍|😮)\\w*,? (wenn|for|für) ", "level": "warn", "msg": "React-Baiting: wird herabgestuft."},
+  {"id": "tag-köder", "regex": "markier(e|t)? (jemanden|eine[n]? freund|deine)|tag (a|your) friend", "level": "warn", "msg": "Tag-Baiting: wird herabgestuft."},
+  {"id": "abstimm-köder", "regex": "stimm\\w* ab mit|vote with|❤️ für .* 👍 für", "level": "warn", "msg": "Vote-Baiting: wird herabgestuft."},
+  {"id": "plattform-verweis", "regex": "tiktok|capcut", "level": "warn", "msg": "Hinweise auf andere Apps (und deren Wasserzeichen) kosten Verteilung."}
+ ],
+ "extra_structures": [
+  {"id": "fb-bait", "regex": "(?i)(?:teil|share)\\w*,? (?:wenn|if)\\b|(?:like|herz)\\w*,? wenn\\b|markier\\w* (?:jemanden|deine)", "name": "Engagement-Köder (Teilen/Liken/Markieren, wenn ...)", "fix": "Streichen. Eine echte Frage zum Inhalt stellen.", "lang": "any"},
+  {"id": "fb-amen", "regex": "(?i)(?:schreib|kommentier)\\w* (?:ja|amen)\\b", "name": "\"Schreib JA\"-Köder", "fix": "Streichen.", "lang": "de"}
+ ]
+}

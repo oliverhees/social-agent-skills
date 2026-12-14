@@ -1,0 +1,18 @@
+{
+  "name": "linkedin-agent-de-free",
+  "description": "Free edition: LinkedIn post/script writer, comment writer, German+English humanizer, algorithm teaser.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Oliver Hees aka Aiianer",
+    "url": "https://aiianer.de"
+  },
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "deutsch",
+    "content",
+    "humanizer",
+    "personal-branding",
+    "b2b"
+  ]
+}

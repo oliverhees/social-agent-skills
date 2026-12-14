@@ -1,0 +1,24 @@
+{
+ "platform": "TikTok", "default_field": "caption", "count_mode": "chars", "hashtag_hard_max": 30,
+ "fields": {
+  "caption": {"label": "Video-Caption", "max_chars": 4000, "ideal": [80, 400], "hook_max": 50, "hashtags": [2, 5], "links": "warn", "links_msg": "Links in Captions sind nicht klickbar und wirken wie Spam.", "emoji_max": 3},
+  "photo_caption": {"label": "Caption Foto-Modus", "max_chars": 4000, "ideal": [100, 900], "hook_max": 50, "hashtags": [2, 5], "links": "warn", "links_msg": "Nicht klickbar.", "emoji_max": 4},
+  "script": {"label": "Gesprochenes Skript", "max_chars": 6000, "ideal": [120, 1300], "hook_max": 90, "hashtags": [0, 0], "emoji_max": 0},
+  "overlay": {"label": "Text-Overlay erste Sekunden", "max_chars": 80, "ideal": [8, 55], "hashtags": [0, 0], "emoji_max": 1},
+  "photo_slide": {"label": "Text auf einem Foto-Slide", "max_chars": 200, "ideal": [10, 150], "hashtags": [0, 0], "emoji_max": 2},
+  "comment": {"label": "Kommentar", "max_chars": 150, "ideal": [15, 150], "hashtags": [0, 0], "links": "fail", "links_msg": "Links in Kommentaren werden gefiltert.", "emoji_max": 2},
+  "reply": {"label": "Antwort", "max_chars": 150, "ideal": [5, 150], "hashtags": [0, 0], "emoji_max": 2},
+  "bio": {"label": "Bio", "max_chars": 80, "ideal": [40, 80], "hashtags": [0, 0], "emoji_max": 3},
+  "name": {"label": "Anzeigename", "max_chars": 30, "ideal": [8, 30], "hashtags": [0, 0], "emoji_max": 1}
+ },
+ "rules": [
+  {"id": "fyp-ketten", "regex": "#(fyp|foryou|foryoupage|fy|viral|xyzbca|fürdich|fuerdich|trending)\\b", "level": "warn", "msg": "#fyp & Co. sagen TikTok nichts über das Thema. Platz für Such-Hashtags nutzen."},
+  {"id": "teil-2-köder", "regex": "(folg|follow)\\w* (für|for) (teil|part) ?2", "level": "warn", "msg": "Nur, wenn Teil 2 schon gedreht ist und binnen 24 h kommt."},
+  {"id": "link-in-bio-spam", "regex": "link in (der )?bio.*link in (der )?bio", "level": "warn", "msg": "Einmal reicht."},
+  {"id": "kommentar-einstieg", "regex": "\\A\\s*(toll|super|nice|so wahr|love this|🔥|😂😂|👏)", "level": "warn", "msg": "Unsichtbarer Kommentar-Einstieg.", "fields": ["comment"]}
+ ],
+ "extra_structures": [
+  {"id": "tt-fyp", "regex": "(?i)#(?:fyp|foryou|foryoupage|viral|fürdich)\\b", "name": "#fyp/#viral-Hashtags", "fix": "Durch Such-Hashtags zum Thema ersetzen.", "lang": "any"},
+  {"id": "tt-intro", "regex": "(?im)^\\s*(?:hey leute|hallo zusammen|hi guys|willkommen zurück)", "name": "Begrüßung als Einstieg", "fix": "Sekunde 0 ist Inhalt. Begrüßung streichen.", "lang": "any"}
+ ]
+}

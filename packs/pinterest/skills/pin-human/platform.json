@@ -1,0 +1,22 @@
+{
+ "platform": "Pinterest", "default_field": "title", "count_mode": "chars", "hashtag_hard_max": 20,
+ "fields": {
+  "title": {"label": "Pin-Titel", "max_chars": 100, "ideal": [40, 100], "hook_max": 40, "hashtags": [0, 0], "emoji_max": 0, "must_have": []},
+  "description": {"label": "Pin-Beschreibung", "max_chars": 500, "ideal": [200, 500], "hook_max": 60, "hashtags": [0, 3], "links": "warn", "links_msg": "URL gehört ins Ziel-Link-Feld, nicht in die Beschreibung.", "emoji_max": 2},
+  "alt_text": {"label": "Alt-Text", "max_chars": 500, "ideal": [80, 250], "hashtags": [0, 0], "emoji_max": 0},
+  "overlay": {"label": "Text auf dem Pin-Bild", "max_chars": 70, "ideal": [15, 55], "hashtags": [0, 0], "emoji_max": 1},
+  "board_name": {"label": "Board-Name", "max_chars": 50, "ideal": [12, 40], "hashtags": [0, 0], "emoji_max": 0},
+  "board_description": {"label": "Board-Beschreibung", "max_chars": 500, "ideal": [150, 500], "hashtags": [0, 0], "emoji_max": 0},
+  "profile_about": {"label": "Profil-Info", "max_chars": 500, "ideal": [120, 500], "hashtags": [0, 0], "emoji_max": 2},
+  "profile_name": {"label": "Profilname", "max_chars": 65, "ideal": [15, 65], "hashtags": [0, 0], "emoji_max": 0},
+  "video_script": {"label": "Video-Pin-Skript", "max_chars": 1500, "ideal": [60, 600], "hook_max": 80, "hashtags": [0, 0], "emoji_max": 0}
+ },
+ "rules": [
+  {"id": "keyword-liste", "regex": "(\\b[\\wäöüß]+,\\s*){6,}", "level": "warn", "msg": "Keyword-Liste statt Satz. Pinterest liest natürliche Sprache besser.", "fields": ["description", "board_description", "profile_about"]},
+  {"id": "clickbait-ohne-begriff", "regex": "\\A\\s*(du wirst nicht glauben|unglaublich|wow|omg|krass)", "level": "warn", "msg": "Titel ohne Suchbegriff vorn rankt nicht.", "fields": ["title"]},
+  {"id": "hashtag-wand", "regex": "(#\\w+\\s*){4,}", "level": "warn", "msg": "Hashtags spielen kaum noch eine Rolle. 0-3."}
+ ],
+ "extra_structures": [
+  {"id": "pin-kw-list", "regex": "(?i)(?:\\b[\\wäöüß]+,\\s*){6,}", "name": "Keyword-Aufzählung", "fix": "In 1-2 natürliche Sätze umschreiben, Hauptbegriff vorn.", "lang": "any"}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "platform": "YouTube Shorts", "default_field": "title", "count_mode": "chars", "hashtag_hard_max": 60,
+ "fields": {
+  "title": {"label": "Titel", "max_chars": 100, "ideal": [25, 60], "hook_max": 60, "hashtags": [0, 1], "emoji_max": 1},
+  "description": {"label": "Beschreibung", "max_chars": 5000, "ideal": [100, 600], "hook_max": 120, "hashtags": [2, 3], "links": "ok", "emoji_max": 3},
+  "script": {"label": "Gesprochenes Skript", "max_chars": 4000, "ideal": [100, 900], "hook_max": 90, "hashtags": [0, 0], "emoji_max": 0},
+  "overlay": {"label": "Text-Overlay", "max_chars": 70, "ideal": [8, 50], "hashtags": [0, 0], "emoji_max": 1},
+  "comment": {"label": "Kommentar bei anderen", "max_chars": 10000, "ideal": [30, 300], "hashtags": [0, 0], "links": "fail", "links_msg": "Links in fremden Kommentaren werden als Spam gefiltert.", "emoji_max": 2},
+  "reply": {"label": "Antwort unter eigenem Short", "max_chars": 10000, "ideal": [10, 300], "hashtags": [0, 0], "emoji_max": 2},
+  "pinned": {"label": "Angehefteter Kommentar", "max_chars": 10000, "ideal": [40, 250], "hashtags": [0, 0], "links": "ok", "emoji_max": 2},
+  "channel_about": {"label": "Kanalbeschreibung", "max_chars": 1000, "ideal": [300, 1000], "hook_max": 150, "hashtags": [0, 0], "emoji_max": 3},
+  "channel_name": {"label": "Kanalname", "max_chars": 50, "ideal": [5, 40], "hashtags": [0, 0], "emoji_max": 0}
+ },
+ "rules": [
+  {"id": "nur-shorts-tag", "regex": "^\\s*#shorts\\s*$", "level": "warn", "msg": "#shorts allein sagt nichts über das Thema. 2-3 Themen-Hashtags."},
+  {"id": "abo-bitte-früh", "regex": "\\A[^\\n]{0,80}(abonnier|subscribe|abo)", "level": "warn", "msg": "Abo-Bitte am Anfang kostet die ersten Sekunden.", "fields": ["script"]},
+  {"id": "intro", "regex": "\\A\\s*(hey leute|hallo zusammen|willkommen|hi guys|in diesem video)", "level": "fail", "msg": "Sekunde 0 ist Inhalt. Keine Begrüßung.", "fields": ["script"]},
+  {"id": "clickbait-caps", "regex": "\\b[A-ZÄÖÜ]{6,}\\b.*\\b[A-ZÄÖÜ]{6,}\\b", "level": "warn", "msg": "Viele Großbuchstaben-Wörter wirken wie Clickbait.", "fields": ["title"]},
+  {"id": "kommentar-einstieg", "regex": "\\A\\s*(toll|super|nice|first|erster|🔥|👏)", "level": "fail", "msg": "Unsichtbarer Kommentar-Einstieg.", "fields": ["comment"]}
+ ],
+ "extra_structures": [
+  {"id": "ys-intro", "regex": "(?im)^\\s*(?:hey leute|hallo zusammen|willkommen zurück|in diesem video)", "name": "Begrüßung/Intro", "fix": "Streichen. Der Shorts-Feed entscheidet in 1-2 Sekunden.", "lang": "any"}
+ ]
+}

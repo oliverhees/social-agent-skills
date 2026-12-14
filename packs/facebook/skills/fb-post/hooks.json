@@ -1,0 +1,173 @@
+{
+ "version": "1.0-de",
+ "note": "20 Hook-Formeln für Facebook 2026 (Posts und Reels). Facebook belohnt Gespräche, Shares und Originalität und stuft Engagement-Köder herab. Zeile 1 wird nach ~125 Zeichen gekürzt.",
+ "rules": [
+  "Keine Köder: nie 'Teile, wenn', 'Kommentiere JA', 'Markiere'.",
+  "Eine echte, konkrete Frage am Ende statt Bitte um Reaktion.",
+  "Zahl oder Szene schlägt Allgemeines.",
+  "Reels: Hook in 2 Sekunden, selbst gedreht.",
+  "Lokaler oder Community-Bezug zieht auf Facebook stärker als anderswo."
+ ],
+ "hooks": [
+  {
+   "id": 1,
+   "name": "Erlebnis mit Preis",
+   "template": "Was passiert ist + was es gekostet hat.",
+   "example": "Letzte Woche hat mich ein vergessener Vertrag 2.300 Euro gekostet.",
+   "best_for": "Vertrauen, Kommentare mit eigenen Erfahrungen",
+   "trap": "Kein echter Preis"
+  },
+  {
+   "id": 2,
+   "name": "Frage aus dem Alltag",
+   "template": "Konkrete Alltagssituation, deine Entscheidung, dann Frage.",
+   "example": "Kunde will Rabatt, weil 'die Konkurrenz billiger ist'. Ich hab Nein gesagt. Wie macht ihr das?",
+   "best_for": "Kommentar-Threads",
+   "trap": "Frage ohne eigene Position"
+  },
+  {
+   "id": 3,
+   "name": "Vorher/Nachher",
+   "template": "Bild vorher, Bild nachher, ein Satz zum Hebel.",
+   "example": "Unser Lager im Januar. Unser Lager heute. Ein Regal-System für 140 Euro.",
+   "best_for": "Shares, lokale Betriebe",
+   "trap": "Unterschied zu klein"
+  },
+  {
+   "id": 4,
+   "name": "Lokaler Bezug",
+   "template": "Ort/Region + konkretes Ereignis.",
+   "example": "Wer in Kassel selbstständig ist: Ab Januar ändert sich das hier.",
+   "best_for": "Lokale Reichweite, Gruppen",
+   "trap": "Zu allgemein"
+  },
+  {
+   "id": 5,
+   "name": "Hinter den Kulissen",
+   "template": "Echter Arbeitsmoment mit einer Lehre.",
+   "example": "So sieht unser Montag um 7 Uhr wirklich aus. Und das eine, was wir nie weglassen.",
+   "best_for": "Nähe",
+   "trap": "Alltag ohne Lehre"
+  },
+  {
+   "id": 6,
+   "name": "Meinung mit Begründung",
+   "template": "Klare Position + Grund aus Erfahrung.",
+   "example": "Ich mache keine kostenlosen Erstberatungen mehr. Hier ist der Grund.",
+   "best_for": "Diskussion",
+   "trap": "Position ohne Erfahrung"
+  },
+  {
+   "id": 7,
+   "name": "Kundengeschichte",
+   "template": "Szene mit Kunde (anonymisiert, mit Erlaubnis).",
+   "example": "\"Können Sie das bis morgen?\" Es war Freitag, 16 Uhr.",
+   "best_for": "Vertrauen, Story",
+   "trap": "Erfundene Kunden"
+  },
+  {
+   "id": 8,
+   "name": "Nützliche Liste",
+   "template": "3-5 konkrete Tipps zu einem Problem.",
+   "example": "3 Dinge, die ich vor jeder Steuererklärung prüfe.",
+   "best_for": "Saves, Shares (ohne Köder)",
+   "trap": "Mehr als 7 Punkte"
+  },
+  {
+   "id": 9,
+   "name": "Fehler-Geständnis",
+   "template": "Eigener Fehler, was er gelehrt hat.",
+   "example": "Mein teuerster Fehler als Gründer: kein schriftliches Angebot.",
+   "best_for": "Vertrauen",
+   "trap": "Fake-Demut"
+  },
+  {
+   "id": 10,
+   "name": "Zahl",
+   "template": "Harte Zahl in Zeile 1, Kontext danach.",
+   "example": "1.400 Bestellungen in einem Jahr. 0 Euro Werbung.",
+   "best_for": "Proof",
+   "trap": "Zahl ohne Beleg"
+  },
+  {
+   "id": 11,
+   "name": "Erinnerung",
+   "template": "Damals-heute-Vergleich mit Bild.",
+   "example": "Vor 10 Jahren haben wir in dieser Garage angefangen.",
+   "best_for": "Emotion, Kommentare der Community",
+   "trap": "Reine Nostalgie ohne Bezug"
+  },
+  {
+   "id": 12,
+   "name": "Danke mit Detail",
+   "template": "Konkreter Dank an Kunden/Team mit Geschichte.",
+   "example": "Danke an Frau Meier, die uns seit 2016 jeden Donnerstag besucht. Gestern hat sie ...",
+   "best_for": "Bindung, lokale Shares",
+   "trap": "Allgemeines Danke"
+  },
+  {
+   "id": 13,
+   "name": "Warnung",
+   "template": "Verbreitete Masche/Fehler + wie man ihn erkennt.",
+   "example": "Gerade gehen gefälschte Rechnungen im Namen der IHK rum. So erkennst du sie.",
+   "best_for": "Shares (echter Nutzen)",
+   "trap": "Panik ohne Beleg"
+  },
+  {
+   "id": 14,
+   "name": "Entscheidungshilfe",
+   "template": "A oder B, mit deiner Empfehlung.",
+   "example": "Leasing oder Kauf für den ersten Firmenwagen? Ich hab beides gemacht.",
+   "best_for": "Kommentare",
+   "trap": "Keine Empfehlung"
+  },
+  {
+   "id": 15,
+   "name": "Ankündigung mit Grund",
+   "template": "Neuigkeit + warum sie für den Leser zählt.",
+   "example": "Ab Januar haben wir samstags offen. Weil ihr das 40-mal gefragt habt.",
+   "best_for": "Reichweite unter Followern",
+   "trap": "Reine Werbung"
+  },
+  {
+   "id": 16,
+   "name": "Frage an Gruppe",
+   "template": "Echte Bitte um Rat in der eigenen Gruppe.",
+   "example": "Ich brauche euren Rat: Welche Buchhaltungs-App nutzt ihr wirklich?",
+   "best_for": "Gruppen-Aktivität",
+   "trap": "Verkappter Pitch"
+  },
+  {
+   "id": 17,
+   "name": "Reel: Ergebnis zuerst",
+   "template": "Ergebnis in Sekunde 0, dann Weg.",
+   "example": "(Fertiges Werkstück) Das hier hat 20 Minuten gedauert. So geht's.",
+   "best_for": "Reels-Reichweite",
+   "trap": "Ergebnis unspektakulär"
+  },
+  {
+   "id": 18,
+   "name": "Reel: Fehler-Stopp",
+   "template": "'Hör auf, {X} zu machen.'",
+   "example": "Hör auf, deine Pfanne mit Spülmittel zu putzen.",
+   "best_for": "Reels, Shares",
+   "trap": "Kein echter Fehler"
+  },
+  {
+   "id": 19,
+   "name": "Reel: POV",
+   "template": "'POV: {Situation der Zielgruppe}'",
+   "example": "POV: Der Handwerker sagt 'ich komm zwischen 8 und 16 Uhr'.",
+   "best_for": "Unterhaltung, Shares",
+   "trap": "Ausgelutscht"
+  },
+  {
+   "id": 20,
+   "name": "Reel: Schritt 1",
+   "template": "'Schritt eins:' sofort.",
+   "example": "Schritt eins: Den Filter rausziehen. So.",
+   "best_for": "Abschluss, Saves",
+   "trap": "Zu viele Schritte"
+  }
+ ]
+}

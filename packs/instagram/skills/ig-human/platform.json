@@ -1,0 +1,232 @@
+{
+ "platform": "Instagram",
+ "default_field": "reel_caption",
+ "count_mode": "chars",
+ "hashtag_hard_max": 5,
+ "fields": {
+  "reel_caption": {
+   "label": "Caption unter einem Reel",
+   "max_chars": 2200,
+   "ideal": [
+    120,
+    700
+   ],
+   "hook_max": 125,
+   "hashtags": [
+    1,
+    5
+   ],
+   "links": "warn",
+   "links_msg": "Links in Captions sind nicht klickbar. Keyword-DM oder Link in Bio.",
+   "emoji_max": 4
+  },
+  "carousel_caption": {
+   "label": "Caption unter einem Karussell",
+   "max_chars": 2200,
+   "ideal": [
+    300,
+    1500
+   ],
+   "hook_max": 125,
+   "hashtags": [
+    1,
+    5
+   ],
+   "links": "warn",
+   "links_msg": "Nicht klickbar.",
+   "emoji_max": 5
+  },
+  "slide": {
+   "label": "Text einer Karussell-Folie",
+   "max_chars": 260,
+   "ideal": [
+    15,
+    200
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 2
+  },
+  "overlay": {
+   "label": "Text-Overlay im Reel (erste Sekunden)",
+   "max_chars": 80,
+   "ideal": [
+    10,
+    60
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 1
+  },
+  "script": {
+   "label": "Gesprochenes Reel-Skript",
+   "max_chars": 3500,
+   "ideal": [
+    150,
+    1100
+   ],
+   "hook_max": 90,
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 0
+  },
+  "story": {
+   "label": "Story-Text pro Bild",
+   "max_chars": 250,
+   "ideal": [
+    10,
+    140
+   ],
+   "hashtags": [
+    0,
+    1
+   ],
+   "emoji_max": 3
+  },
+  "comment": {
+   "label": "Kommentar bei anderen",
+   "max_chars": 2200,
+   "ideal": [
+    40,
+    300
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "links": "fail",
+   "links_msg": "Links in fremden Kommentaren = Spam.",
+   "emoji_max": 2
+  },
+  "reply": {
+   "label": "Antwort unter eigenem Post",
+   "max_chars": 2200,
+   "ideal": [
+    10,
+    300
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 2
+  },
+  "bio": {
+   "label": "Bio",
+   "max_chars": 150,
+   "ideal": [
+    80,
+    150
+   ],
+   "hashtags": [
+    0,
+    1
+   ],
+   "emoji_max": 4
+  },
+  "name": {
+   "label": "Name-Feld (durchsuchbar)",
+   "max_chars": 64,
+   "ideal": [
+    15,
+    64
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 0
+  },
+  "dm": {
+   "label": "Direktnachricht",
+   "max_chars": 1000,
+   "ideal": [
+    40,
+    500
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 3
+  },
+  "alt_text": {
+   "label": "Alt-Text",
+   "max_chars": 100,
+   "ideal": [
+    40,
+    100
+   ],
+   "hashtags": [
+    0,
+    0
+   ],
+   "emoji_max": 0
+  }
+ },
+ "rules": [
+  {
+   "id": "tag-köder",
+   "regex": "markier(e|t)? (jemanden|eine[n]? freund)|tag (a|your) friend|tagge? (jemanden|deine)",
+   "level": "warn",
+   "msg": "Tag-Köder: Meta stuft Engagement-Bait seit Jahren herab, und es wirkt billig."
+  },
+  {
+   "id": "generische-hashtags",
+   "regex": "#(reels|explore|explorepage|viral|fyp|foryou|instagood|reelsinstagram)\\b",
+   "level": "warn",
+   "msg": "Generische Hashtags helfen laut Instagram nicht bei Explore und können schaden."
+  },
+  {
+   "id": "plattform-verweis",
+   "regex": "tiktok|auf tiktok|capcut",
+   "level": "warn",
+   "msg": "Hinweise auf andere Apps (und deren Wasserzeichen) kosten Verteilung."
+  },
+  {
+   "id": "großartiger-beitrag",
+   "regex": "\\A\\s*(toller|super|krasser|great|love this|so true|🔥|😍|👏)",
+   "level": "fail",
+   "msg": "Unsichtbarer Kommentar-Einstieg.",
+   "fields": [
+    "comment"
+   ]
+  }
+ ],
+ "extra_structures": [
+  {
+   "id": "ig-hashtag-wall",
+   "regex": "(?:#\\w+[ \\t]*){6,}",
+   "name": "Hashtag-Wand (6+), über dem Limit",
+   "fix": "3-5 konkrete Themen-Hashtags. Mehr geht technisch nicht mehr.",
+   "lang": "any"
+  },
+  {
+   "id": "ig-dot-spacer",
+   "regex": "(?m)^\\s*[.·•]\\s*$\\n^\\s*[.·•]\\s*$",
+   "name": "Punkt-Abstandshalter vor Hashtags",
+   "fix": "Alter Trick, wirkt heute wie Schablone. Streichen.",
+   "lang": "any"
+  },
+  {
+   "id": "ig-emoji-wall",
+   "regex": "(?:[\\U0001F300-\\U0001FAFF]\\s*){5,}",
+   "name": "Emoji-Wand (5+ am Stück)",
+   "fix": "Ein Emoji, wo es etwas sagt.",
+   "lang": "any"
+  },
+  {
+   "id": "ig-tag-bait",
+   "regex": "(?i)markier(?:e|t)? (?:jemanden|eine[n]? freund)",
+   "name": "Tag-Köder",
+   "fix": "Durch eine Send-Begründung ersetzen: Für wen genau ist das?",
+   "lang": "de"
+  }
+ ]
+}
